@@ -1,0 +1,870 @@
+[
+  {
+    "group": "systems",
+    "asset": "systems-1.jpeg",
+    "original": "0.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\0.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-1.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-2.jpeg",
+    "original": "DOUBLE CLIMBER.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\DOUBLE CLIMBER.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-2.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-3.jpeg",
+    "original": "SEASOW.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\SEASOW.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-3.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-4.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.25 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.25 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-4.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-5.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.25 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.25 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-5.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-6.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.26 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.26 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-6.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-7.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.26 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.26 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-7.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-8.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.27 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.27 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-8.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-9.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.27 AM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.27 AM (2).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-9.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-10.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.27 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.27 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-10.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-11.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.31 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.31 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-11.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-12.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.32 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.32 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-12.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-13.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.33 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.33 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-13.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-14.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.33 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.33 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-14.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-15.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.34 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.34 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-15.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-16.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.34 AM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.34 AM (2).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-16.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-17.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.34 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.34 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-17.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-18.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.35 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.35 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-18.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-19.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.35 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.35 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-19.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-20.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.37 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.37 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-20.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-21.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.37 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.37 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-21.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-22.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.38 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.38 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-22.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-23.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.38 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.38 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-23.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-24.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.40 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.40 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-24.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-25.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.41 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.41 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-25.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-26.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.41 AM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.41 AM (2).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-26.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-27.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.41 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.41 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-27.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-28.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.42 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.42 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-28.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-29.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.42 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.42 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-29.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-30.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.43 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.43 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-30.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-31.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.43 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.43 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-31.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-32.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.44 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.44 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-32.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-33.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.44 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.44 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-33.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-34.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.45 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.45 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-34.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-35.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.46 AM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.46 AM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-35.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-36.jpeg",
+    "original": "WhatsApp Image 2026-05-23 at 11.52.46 AM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-05-23 at 11.52.46 AM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-36.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-37.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.21 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.21 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-37.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-38.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.21 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.21 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-38.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-39.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.21 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.21 PM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-39.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-40.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.22 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.22 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-40.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-41.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.22 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.22 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-41.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-42.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.22 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.22 PM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-42.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-43.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.23 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.23 PM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-43.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-44.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.24 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.24 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-44.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-45.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.24 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.24 PM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-45.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-46.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.25 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.25 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-46.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-47.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.25 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.25 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-47.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-48.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.25 PM (3).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.25 PM (3).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-48.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-49.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.25 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.25 PM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-49.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-50.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.26 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.26 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-50.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-51.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.26 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.26 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-51.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-52.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.26 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.26 PM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-52.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-53.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.27 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.27 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-53.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-54.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.27 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.27 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-54.jpeg"
+  },
+  {
+    "group": "systems",
+    "asset": "systems-55.jpeg",
+    "original": "WhatsApp Image 2026-07-22 at 1.39.27 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY SYSTEMS\\WhatsApp Image 2026-07-22 at 1.39.27 PM.jpeg",
+    "publicPath": "/images/client-catalog/systems/systems-55.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-1.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.06 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.06 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-1.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-2.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.07 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.07 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-2.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-3.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.07 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.07 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-3.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-4.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.07 PM (3).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.07 PM (3).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-4.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-5.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.07 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.07 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-5.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-6.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.08 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.08 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-6.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-7.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.08 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.08 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-7.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-8.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.08 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.08 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-8.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-9.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.09 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.09 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-9.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-10.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.09 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.09 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-10.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-11.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.09 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.09 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-11.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-12.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.10 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.10 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-12.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-13.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.10 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.10 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-13.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-14.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.11 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.11 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-14.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-15.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.12 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.12 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-15.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-16.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.12 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.12 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-16.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-17.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.12 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.12 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-17.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-18.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.13 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.13 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-18.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-19.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.13 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.13 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-19.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-20.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.14 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.14 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-20.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-21.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.14 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.14 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-21.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-22.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.14 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.14 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-22.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-23.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.15 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.15 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-23.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-24.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.15 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.15 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-24.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-25.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.15 PM (3).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.15 PM (3).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-25.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-26.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.15 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.15 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-26.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-27.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.16 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.16 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-27.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-28.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.16 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.16 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-28.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-29.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.16 PM (3).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.16 PM (3).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-29.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-30.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.16 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.16 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-30.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-31.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.17 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.17 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-31.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-32.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.17 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.17 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-32.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-33.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.17 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.17 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-33.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-34.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.18 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.18 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-34.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-35.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.18 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.18 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-35.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-36.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.18 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.18 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-36.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-37.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.19 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.19 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-37.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-38.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.19 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.19 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-38.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-39.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.19 PM (3).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.19 PM (3).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-39.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-40.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.19 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.19 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-40.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-41.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.20 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.20 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-41.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-42.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.20 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.20 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-42.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-43.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.21 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.21 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-43.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-44.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.21 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.21 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-44.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-45.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.21 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.21 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-45.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-46.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.22 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.22 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-46.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-47.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.22 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.22 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-47.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-48.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.22 PM (3).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.22 PM (3).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-48.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-49.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.22 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.22 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-49.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-50.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.23 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.23 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-50.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-51.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.23 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.23 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-51.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-52.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.23 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.23 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-52.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-53.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.24 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.24 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-53.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-54.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.25 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.25 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-54.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-55.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.25 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.25 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-55.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-56.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.25 PM (3).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.25 PM (3).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-56.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-57.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.25 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.25 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-57.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-58.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.26 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.26 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-58.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-59.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.26 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.26 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-59.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-60.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.27 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.27 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-60.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-61.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.27 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.27 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-61.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-62.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.28 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.28 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-62.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-63.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.28 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.28 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-63.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-64.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.28 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.28 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-64.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-65.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.29 PM (1).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.29 PM (1).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-65.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-66.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.29 PM (2).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.29 PM (2).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-66.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-67.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.29 PM (3).jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.29 PM (3).jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-67.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-68.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.29 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.29 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-68.jpeg"
+  },
+  {
+    "group": "decorative",
+    "asset": "decorative-69.jpeg",
+    "original": "WhatsApp Image 2026-07-17 at 3.38.30 PM.jpeg",
+    "source": "C:\\Programming\\Scripts\\Our Client Websites\\Multiplay Gym website\\multiplay-equipments\\multiplay\\Product info\\MULTIPLAY & EQUIPMENTS  FOLDER\\MULTIPLAY & EQUIPMENTS  FOLDER\\DECORATIVE ITEMS\\WhatsApp Image 2026-07-17 at 3.38.30 PM.jpeg",
+    "publicPath": "/images/client-catalog/decorative/decorative-69.jpeg"
+  }
+]
