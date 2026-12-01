@@ -35,7 +35,7 @@ export function EnquiryCart() {
                     <Image src={p.images[0]} alt={p.name} fill sizes="112px" className={p.shot === "studio" ? "object-contain p-1" : "object-cover"} />
                   </Link>
                   <div className="flex min-w-0 flex-1 flex-col justify-between">
-                    <Link href={`/products/${p.slug}`} className="font-display text-xl font-bold uppercase italic leading-tight hover:text-brand">{p.name}</Link>
+                    <Link href={`/products/${p.slug}`} className="font-display text-xl font-bold  leading-tight hover:text-brand">{p.name}</Link>
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-1" role="group" aria-label={`Quantity for ${p.name}`}>
                         <button type="button" aria-label="Decrease quantity" onClick={() => setQty(i.slug, i.qty - 1)} className="grid h-11 w-11 place-items-center rounded-full border-2 border-ink/15 hover:border-ink"><Minus size={16} /></button>

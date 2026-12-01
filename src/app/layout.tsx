@@ -1,8 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource/barlow-condensed/700.css";
-import "@fontsource/barlow-condensed/700-italic.css";
-import "@fontsource/barlow-condensed/800-italic.css";
-import "@fontsource-variable/dm-sans";
+import { DM_Sans, Poppins } from "next/font/google";
 import "./globals.css";
 import { EnquiryProvider } from "@/components/EnquiryProvider";
 import { Header } from "@/components/Header";
@@ -10,6 +7,9 @@ import { Footer } from "@/components/Footer";
 import { EnquiryToast } from "@/components/EnquiryToast";
 import { MotionRoot } from "@/components/MotionRoot";
 import { site } from "@/data/site";
+
+const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-dm-sans", display: "swap" });
+const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-poppins", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -28,7 +28,7 @@ export const viewport: Viewport = { themeColor: "#0B0B0D" };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body>
+      <body className={`${dmSans.variable} ${poppins.variable}`}>
         <MotionRoot>
           <EnquiryProvider>
             <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded focus:bg-white focus:px-4 focus:py-2">

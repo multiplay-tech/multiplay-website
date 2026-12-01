@@ -49,7 +49,7 @@ export default function AboutPage() {
             {categories.map((c) => (
               <li key={c.slug}>
                 <Link href={`/catalog/${c.slug}`} className="block h-full rounded-2xl bg-white/5 p-5 transition hover:bg-brand">
-                  <h3 className="font-display text-2xl font-bold uppercase italic leading-tight">{c.name}</h3>
+                  <h3 className="font-display text-2xl font-bold  leading-tight">{c.name}</h3>
                   <p className="mt-2 text-sm text-white/70">{c.short}</p>
                 </Link>
               </li>
@@ -63,7 +63,7 @@ export default function AboutPage() {
         <ul className="mt-8 flex flex-wrap gap-3">
           {solutions.map((s) => (
             <li key={s.slug}>
-              <Link href={`/solutions#${s.slug}`} className="inline-flex min-h-[48px] items-center rounded-full bg-white px-6 font-display text-xl font-bold uppercase italic ring-1 ring-ink/10 transition hover:bg-sun">
+              <Link href={`/solutions#${s.slug}`} className="inline-flex min-h-[48px] items-center rounded-full bg-white px-6 font-display text-xl font-bold  ring-1 ring-ink/10 transition hover:bg-sun">
                 {s.title}
               </Link>
             </li>

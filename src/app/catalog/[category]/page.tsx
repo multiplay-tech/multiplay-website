@@ -32,7 +32,7 @@ export default async function CategoryPage({ params }: Props) {
       </PageHero>
       <div className="container-x py-12 sm:py-16">
         <nav className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-2 sm:mx-0 sm:flex-wrap sm:px-0" aria-label="Categories">
-          <Link href="/catalog" className="min-h-[44px] shrink-0 rounded-full border-2 border-ink/15 bg-white px-5 py-2 font-display text-base font-bold uppercase tracking-wide hover:border-ink">
+          <Link href="/catalog" className="min-h-[44px] shrink-0 rounded-full border-2 border-ink/15 bg-white px-5 py-2 font-display text-base font-bold tracking-normal hover:border-ink">
             All
           </Link>
           {categories.map((x) => (
@@ -40,7 +40,7 @@ export default async function CategoryPage({ params }: Props) {
               key={x.slug}
               href={`/catalog/${x.slug}`}
               aria-current={x.slug === c.slug ? "page" : undefined}
-              className={`min-h-[44px] shrink-0 rounded-full border-2 px-5 py-2 font-display text-base font-bold uppercase tracking-wide transition ${
+              className={`min-h-[44px] shrink-0 rounded-full border-2 px-5 py-2 font-display text-base font-bold tracking-normal transition ${
                 x.slug === c.slug ? "border-brand bg-brand text-white" : "border-ink/15 bg-white hover:border-ink"
               }`}
             >
@@ -58,7 +58,7 @@ export default async function CategoryPage({ params }: Props) {
         ) : (
           <div className={`mt-10 grid place-items-center rounded-[2rem] px-6 py-20 text-center ${c.tone}`}>
             <CategoryIcon slug={c.slug} size={72} />
-            <h2 className="mt-5 font-display text-4xl font-extrabold uppercase italic">Ask about this range</h2>
+            <h2 className="mt-5 font-display text-4xl font-bold ">Ask about this range</h2>
             <p className="mt-3 max-w-md opacity-90">
               {c.name} is part of our range. Tell us what you need and we will share options and a quotation.
             </p>

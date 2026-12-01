@@ -80,7 +80,7 @@ export function CatalogBrowser() {
               role="tab"
               aria-selected={on}
               onClick={() => setCat(c.slug)}
-              className={`min-h-[44px] shrink-0 rounded-full border-2 px-5 font-display text-base font-bold uppercase tracking-wide transition ${
+              className={`min-h-[44px] shrink-0 rounded-full border-2 px-5 font-display text-base font-bold tracking-normal transition ${
                 on ? "border-brand bg-brand text-white" : "border-ink/15 bg-white hover:border-ink"
               }`}
             >
@@ -103,7 +103,7 @@ export function CatalogBrowser() {
       ) : (
         <div className="mt-10 grid place-items-center rounded-3xl border-2 border-dashed border-ink/20 bg-white px-6 py-16 text-center">
           <SearchX size={44} className="text-ink/40" />
-          <h2 className="mt-4 font-display text-3xl font-bold uppercase italic">
+          <h2 className="mt-4 font-display text-3xl font-bold ">
             {activeCat && !q ? `Ask us about ${activeCat.name}` : "No products match"}
           </h2>
           <p className="mt-2 max-w-md text-ink/70">

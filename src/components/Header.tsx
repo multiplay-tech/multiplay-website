@@ -44,7 +44,7 @@ export function Header() {
       <div className="container-x flex h-[72px] items-center justify-between">
         <Link href="/" className="flex items-center gap-3 text-white" aria-label={`${site.name} home`}>
           <Image src="/images/brand/logo-round.jpeg" alt="" width={48} height={48} className="h-11 w-11 rounded-full" priority />
-          <span className="hidden font-display text-xl font-extrabold uppercase italic leading-none sm:block">
+          <span className="hidden font-display text-xl font-bold  leading-none sm:block">
             Multiplay <span className="text-brand-light">&amp;</span> Equipments
           </span>
         </Link>
@@ -56,7 +56,7 @@ export function Header() {
               <Link
                 key={n.href}
                 href={n.href}
-                className={`relative font-display text-lg font-bold uppercase tracking-wide text-white transition hover:text-sun ${
+                className={`relative font-display text-lg font-bold tracking-normal text-white transition hover:text-sun ${
                   active ? "text-sun" : ""
                 }`}
               >
@@ -69,7 +69,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <Link
             href="/enquiry"
-            className="relative inline-flex min-h-[44px] items-center gap-2 rounded-full bg-brand px-4 font-display text-base font-bold uppercase tracking-wide text-white transition hover:bg-brand-light"
+            className="relative inline-flex min-h-[44px] items-center gap-2 rounded-full bg-brand px-4 font-display text-base font-bold tracking-normal text-white transition hover:bg-brand-light"
             aria-label={`Enquiry list, ${ready ? count : 0} items`}
           >
             <ClipboardList size={18} />
@@ -94,7 +94,7 @@ export function Header() {
       {open && (
         <nav id="mobile-menu" className="container-x flex h-[calc(100dvh-72px)] flex-col gap-2 pb-10 pt-6 md:hidden" aria-label="Mobile">
           {[{ href: "/", label: "Home" }, ...nav].map((n) => (
-            <Link key={n.href} href={n.href} className="border-b border-white/10 py-4 font-display text-4xl font-extrabold uppercase italic text-white">
+            <Link key={n.href} href={n.href} className="border-b border-white/10 py-4 font-display text-4xl font-bold  text-white">
               {n.label}
             </Link>
           ))}

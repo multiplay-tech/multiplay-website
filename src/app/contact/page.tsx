@@ -29,7 +29,7 @@ export default async function ContactPage({ searchParams }: Props) {
         </div>
         <aside id="contact-details" className="lg:col-span-4">
           <div className="rounded-3xl bg-ink p-7 text-white">
-            <h2 className="font-display text-3xl font-extrabold uppercase italic">Direct contact</h2>
+            <h2 className="font-display text-3xl font-bold ">Direct contact</h2>
             {hasDetails ? (
               <ul className="mt-5 space-y-4">
                 {c.phone && (

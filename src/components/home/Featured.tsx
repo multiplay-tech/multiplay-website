@@ -6,7 +6,7 @@ import { Reveal, SplitHeading } from "../Motion";
 
 export function Featured() {
   const featured = featuredProducts();
-  const categories = ["multiplay-systems", "outdoor-play", "outdoor-gym", "gym-equipment", "park-furniture", "accessories-other"];
+  const categories = ["multiplay-systems", "outdoor-play", "outdoor-gym", "gym-equipment", "park-furniture", "sports-equipment", "decorative-items", "gym-accessories"];
   const items = categories.map((category) => featured.find((p) => p.category === category)
     ?? products.find((p) => p.category === category)).filter((p): p is NonNullable<typeof p> => Boolean(p));
   return (

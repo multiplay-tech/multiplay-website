@@ -6,6 +6,9 @@ export type CategorySlug =
   | "gym-equipment"
   | "pool-slides"
   | "park-furniture"
+  | "gym-accessories"
+  | "sports-equipment"
+  | "decorative-items"
   | "accessories-other";
 
 export type Category = {
@@ -81,6 +84,32 @@ export const categories: Category[] = [
     image: "/images/client-catalog/all-photos/asset-65.jpeg",
     tone: "bg-leaf text-white",
     group: "Park Furniture",
+  },
+  {
+    slug: "gym-accessories",
+    name: "Gym Accessories",
+    short: "Free weights, floor protection and training accessories.",
+    blurb: "Supporting equipment and accessories for indoor gym spaces.",
+    image: "/images/client-catalog/all-photos/asset-378.jpeg",
+    tone: "bg-brand text-white",
+    group: "Outdoor Gym & Fitness",
+  },
+  {
+    slug: "sports-equipment",
+    name: "Sports Equipment",
+    short: "Court equipment and sports installations.",
+    blurb: "Sports equipment for courts and recreation areas.",
+    tone: "bg-sky text-white",
+    group: "Accessories & Other Equipment",
+  },
+  {
+    slug: "decorative-items",
+    name: "Decorative Items",
+    short: "Sculptures and decorative pieces for public spaces.",
+    blurb: "Decorative sculptures and features for gardens, parks and public spaces.",
+    image: "/images/client-catalog/decorative/decorative-27.jpeg",
+    tone: "bg-coral text-ink",
+    group: "Accessories & Other Equipment",
   },
   {
     slug: "accessories-other",

@@ -19,12 +19,12 @@ export function ProductCard({ product, priority }: { product: Product; priority?
       </Link>
       <div className="flex flex-1 flex-col gap-3 p-5">
         <span className="eyebrow text-brand">{cat?.name}</span>
-        <h3 className="font-display text-2xl font-bold uppercase italic leading-none">{product.name}</h3>
+        <h3 className="font-display text-2xl font-bold  leading-none">{product.name}</h3>
         <p className="text-sm leading-relaxed text-ink/70">{product.short}</p>
         <div className="mt-auto flex flex-wrap items-center gap-2 pt-2">
           <Link
             href={`/products/${product.slug}`}
-            className="inline-flex min-h-[44px] items-center gap-1 rounded-full bg-ink px-4 py-2 font-display text-base font-bold uppercase tracking-wide text-white transition hover:bg-brand"
+            className="inline-flex min-h-[44px] items-center gap-1 rounded-full bg-ink px-4 py-2 font-display text-base font-bold tracking-normal text-white transition hover:bg-brand"
           >
             View Product <ArrowUpRight size={18} />
           </Link>

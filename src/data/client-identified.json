@@ -1009,11 +1009,11 @@
   },
   {
     "slug": "outdoor-fitness-station-199",
-    "name": "Outdoor Fitness Station",
-    "category": "outdoor-gym",
-    "subcategory": "Fitness stations",
-    "short": "Outdoor fitness station shown in the supplied source image.",
-    "description": "Outdoor fitness station shown in the supplied source image. Dimensions, materials, colour options and pricing are provided with a quotation.",
+    "name": "Home Gym Station",
+    "category": "gym-equipment",
+    "subcategory": "Strength machines",
+    "short": "Home gym station with weight stack.",
+    "description": "Home gym station with weight stack. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/all-photos/asset-219.jpeg"
     ],
@@ -1149,11 +1149,11 @@
   },
   {
     "slug": "outdoor-balance-trainer-213",
-    "name": "Outdoor Balance Trainer",
+    "name": "Outdoor Abdominal Bench",
     "category": "outdoor-gym",
-    "subcategory": "Balance stations",
-    "short": "Outdoor balance training station.",
-    "description": "Outdoor balance training station. Dimensions, materials, colour options and pricing are provided with a quotation.",
+    "subcategory": "Fitness benches",
+    "short": "Outdoor abdominal bench.",
+    "description": "Outdoor abdominal bench. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/all-photos/asset-233.jpeg"
     ],
@@ -1177,11 +1177,11 @@
   },
   {
     "slug": "outdoor-fitness-station-216",
-    "name": "Outdoor Fitness Station",
+    "name": "Outdoor Chest Press Station",
     "category": "outdoor-gym",
-    "subcategory": "Fitness stations",
-    "short": "Outdoor fitness station with upright handles and foot plates.",
-    "description": "Outdoor fitness station with upright handles and foot plates. Dimensions, materials, colour options and pricing are provided with a quotation.",
+    "subcategory": "Strength stations",
+    "short": "Outdoor chest press station.",
+    "description": "Outdoor chest press station. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/all-photos/asset-236.jpeg"
     ],
@@ -1205,11 +1205,11 @@
   },
   {
     "slug": "outdoor-playground-system-219",
-    "name": "Outdoor Playground System",
-    "category": "multiplay-systems",
-    "subcategory": "Multiplay systems",
-    "short": "Installed outdoor play system with slides and platforms.",
-    "description": "Installed outdoor play system with slides and platforms. Dimensions, materials, colour options and pricing are provided with a quotation.",
+    "name": "Outdoor Chest Press Station",
+    "category": "outdoor-gym",
+    "subcategory": "Strength stations",
+    "short": "Installed outdoor chest press exercise station.",
+    "description": "Installed outdoor chest press exercise station. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/all-photos/asset-239.jpeg"
     ],
@@ -1261,11 +1261,11 @@
   },
   {
     "slug": "outdoor-fitness-station-224",
-    "name": "Outdoor Fitness Station",
+    "name": "Outdoor Chest Press Station",
     "category": "outdoor-gym",
-    "subcategory": "Fitness stations",
-    "short": "Outdoor fitness station shown in the supplied source image.",
-    "description": "Outdoor fitness station shown in the supplied source image. Dimensions, materials, colour options and pricing are provided with a quotation.",
+    "subcategory": "Strength stations",
+    "short": "Outdoor chest press station.",
+    "description": "Outdoor chest press station. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/all-photos/asset-244.jpg"
     ],
@@ -1401,11 +1401,11 @@
   },
   {
     "slug": "outdoor-climber-with-slide-245",
-    "name": "Outdoor Climber with Slide",
-    "category": "multiplay-systems",
-    "subcategory": "Multiplay systems",
-    "short": "Climbing structure with an attached slide.",
-    "description": "Climbing structure with an attached slide. Dimensions, materials, colour options and pricing are provided with a quotation.",
+    "name": "Indoor Leg Press Machine",
+    "category": "gym-equipment",
+    "subcategory": "Strength machines",
+    "short": "Indoor leg press machine.",
+    "description": "Indoor leg press machine. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/all-photos/asset-265.jpg"
     ],
@@ -1486,7 +1486,7 @@
   {
     "slug": "gym-flooring-tiles-264",
     "name": "Gym Flooring Tiles",
-    "category": "accessories-other",
+    "category": "gym-accessories",
     "subcategory": "Gym flooring",
     "short": "Interlocking gym floor tiles.",
     "description": "Interlocking gym floor tiles. Dimensions, materials, colour options and pricing are provided with a quotation.",
@@ -1653,11 +1653,11 @@
   },
   {
     "slug": "outdoor-fitness-equipment-291",
-    "name": "Outdoor Fitness Equipment",
-    "category": "outdoor-gym",
-    "subcategory": "Fitness stations",
-    "short": "Outdoor fitness equipment frame.",
-    "description": "Outdoor fitness equipment frame. Dimensions, materials, colour options and pricing are provided with a quotation.",
+    "name": "Cable Crossover Machine",
+    "category": "gym-equipment",
+    "subcategory": "Strength machines",
+    "short": "Cable crossover strength machine.",
+    "description": "Cable crossover strength machine. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/all-photos/asset-311.jpg"
     ],
@@ -1667,11 +1667,11 @@
   },
   {
     "slug": "outdoor-multi-station-293",
-    "name": "Outdoor Multi Station",
-    "category": "outdoor-gym",
-    "subcategory": "Fitness stations",
-    "short": "Outdoor fitness station for multiple users.",
-    "description": "Outdoor fitness station for multiple users. Dimensions, materials, colour options and pricing are provided with a quotation.",
+    "name": "Indoor Multi Gym Machine",
+    "category": "gym-equipment",
+    "subcategory": "Strength machines",
+    "short": "Indoor multi gym machine.",
+    "description": "Indoor multi gym machine. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/all-photos/asset-313.jpg"
     ],
@@ -1835,11 +1835,11 @@
   },
   {
     "slug": "outdoor-seated-trainer-305",
-    "name": "Outdoor Seated Trainer",
+    "name": "Outdoor Abdominal Bench",
     "category": "outdoor-gym",
-    "subcategory": "Fitness stations",
-    "short": "Outdoor seated training station.",
-    "description": "Outdoor seated training station. Dimensions, materials, colour options and pricing are provided with a quotation.",
+    "subcategory": "Fitness benches",
+    "short": "Outdoor abdominal bench.",
+    "description": "Outdoor abdominal bench. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/all-photos/asset-325.jpeg"
     ],
@@ -1892,8 +1892,8 @@
   {
     "slug": "foam-roller-336",
     "name": "Foam Roller",
-    "category": "accessories-other",
-    "subcategory": "Fitness accessories",
+    "category": "gym-accessories",
+    "subcategory": "Training accessories",
     "short": "Foam roller for training and recovery.",
     "description": "Foam roller for training and recovery. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
@@ -1906,8 +1906,8 @@
   {
     "slug": "exercise-ball-337",
     "name": "Exercise Ball",
-    "category": "accessories-other",
-    "subcategory": "Fitness accessories",
+    "category": "gym-accessories",
+    "subcategory": "Training accessories",
     "short": "Inflatable exercise ball.",
     "description": "Inflatable exercise ball. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
@@ -1920,8 +1920,8 @@
   {
     "slug": "ab-roller-338",
     "name": "Ab Roller",
-    "category": "accessories-other",
-    "subcategory": "Fitness accessories",
+    "category": "gym-accessories",
+    "subcategory": "Training accessories",
     "short": "Abdominal roller with handles.",
     "description": "Abdominal roller with handles. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
@@ -1933,9 +1933,9 @@
   },
   {
     "slug": "push-up-bars-339",
-    "name": "Push Up Bars",
-    "category": "accessories-other",
-    "subcategory": "Fitness accessories",
+    "name": "Push-Up Bars",
+    "category": "gym-accessories",
+    "subcategory": "Training accessories",
     "short": "Push-up training bars.",
     "description": "Push-up training bars. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
@@ -1962,7 +1962,7 @@
   {
     "slug": "gym-floor-mat-341",
     "name": "Gym Floor Mat",
-    "category": "accessories-other",
+    "category": "gym-accessories",
     "subcategory": "Gym flooring",
     "short": "Interlocking floor mat for gym use.",
     "description": "Interlocking floor mat for gym use. Dimensions, materials, colour options and pricing are provided with a quotation.",
@@ -2102,7 +2102,7 @@
   {
     "slug": "decorative-elephant-sculpture-2",
     "name": "Decorative Elephant Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Elephant Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Elephant Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2116,7 +2116,7 @@
   {
     "slug": "garden-lawn-sculpture-3",
     "name": "Garden Lawn Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Garden Lawn Sculpture from the supplied decorative items photo range.",
     "description": "Garden Lawn Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2130,7 +2130,7 @@
   {
     "slug": "decorative-elephant-statue-4",
     "name": "Decorative Elephant Statue",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Elephant Statue from the supplied decorative items photo range.",
     "description": "Decorative Elephant Statue for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2144,7 +2144,7 @@
   {
     "slug": "decorative-elephant-sculpture-5",
     "name": "Decorative Elephant Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Elephant Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Elephant Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2158,7 +2158,7 @@
   {
     "slug": "garden-deer-sculpture-6",
     "name": "Garden Deer Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Garden Deer Sculpture from the supplied decorative items photo range.",
     "description": "Garden Deer Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2172,7 +2172,7 @@
   {
     "slug": "decorative-fountain-7",
     "name": "Decorative Fountain",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Fountain from the supplied decorative items photo range.",
     "description": "Decorative Fountain for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2186,7 +2186,7 @@
   {
     "slug": "decorative-statue-set-8",
     "name": "Decorative Statue Set",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Statue Set from the supplied decorative items photo range.",
     "description": "Decorative Statue Set for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2200,7 +2200,7 @@
   {
     "slug": "decorative-swan-sculpture-9",
     "name": "Decorative Swan Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Swan Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Swan Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2214,7 +2214,7 @@
   {
     "slug": "decorative-garden-sculpture-10",
     "name": "Decorative Garden Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Garden Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Garden Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2228,7 +2228,7 @@
   {
     "slug": "decorative-swan-pair-11",
     "name": "Decorative Swan Pair",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Swan Pair from the supplied decorative items photo range.",
     "description": "Decorative Swan Pair for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2242,7 +2242,7 @@
   {
     "slug": "shell-garden-fountain-12",
     "name": "Shell Garden Fountain",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Shell Garden Fountain from the supplied decorative items photo range.",
     "description": "Shell Garden Fountain for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2256,7 +2256,7 @@
   {
     "slug": "decorative-figurines-13",
     "name": "Decorative Figurines",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Figurines from the supplied decorative items photo range.",
     "description": "Decorative Figurines for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2270,7 +2270,7 @@
   {
     "slug": "outdoor-gateway-sculpture-15",
     "name": "Outdoor Gateway Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Outdoor Gateway Sculpture from the supplied decorative items photo range.",
     "description": "Outdoor Gateway Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2284,7 +2284,7 @@
   {
     "slug": "garden-giraffe-sculpture-16",
     "name": "Garden Giraffe Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Garden Giraffe Sculpture from the supplied decorative items photo range.",
     "description": "Garden Giraffe Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2298,7 +2298,7 @@
   {
     "slug": "decorative-animal-sculpture-20",
     "name": "Decorative Animal Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Animal Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Animal Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2312,7 +2312,7 @@
   {
     "slug": "decorative-giraffe-sculpture-21",
     "name": "Decorative Giraffe Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Giraffe Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Giraffe Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2326,7 +2326,7 @@
   {
     "slug": "decorative-cow-sculpture-22",
     "name": "Decorative Cow Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Cow Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Cow Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2340,7 +2340,7 @@
   {
     "slug": "garden-giraffe-statue-26",
     "name": "Garden Giraffe Statue",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Garden Giraffe Statue from the supplied decorative items photo range.",
     "description": "Garden Giraffe Statue for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2354,7 +2354,7 @@
   {
     "slug": "blue-giraffe-sculpture-27",
     "name": "Blue Giraffe Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Blue Giraffe Sculpture from the supplied decorative items photo range.",
     "description": "Blue Giraffe Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2368,7 +2368,7 @@
   {
     "slug": "decorative-swan-sculpture-32",
     "name": "Decorative Swan Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Swan Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Swan Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2382,7 +2382,7 @@
   {
     "slug": "decorative-lion-head-37",
     "name": "Decorative Lion Head",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Lion Head from the supplied decorative items photo range.",
     "description": "Decorative Lion Head for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2396,7 +2396,7 @@
   {
     "slug": "decorative-deer-sculpture-38",
     "name": "Decorative Deer Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Deer Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Deer Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2410,7 +2410,7 @@
   {
     "slug": "decorative-giraffe-pair-39",
     "name": "Decorative Giraffe Pair",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Giraffe Pair from the supplied decorative items photo range.",
     "description": "Decorative Giraffe Pair for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2424,7 +2424,7 @@
   {
     "slug": "decorative-animal-sculpture-40",
     "name": "Decorative Animal Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Animal Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Animal Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2438,7 +2438,7 @@
   {
     "slug": "decorative-elephant-sculpture-42",
     "name": "Decorative Elephant Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Elephant Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Elephant Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2452,7 +2452,7 @@
   {
     "slug": "decorative-garden-sculpture-43",
     "name": "Decorative Garden Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Garden Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Garden Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2466,7 +2466,7 @@
   {
     "slug": "decorative-swan-statues-45",
     "name": "Decorative Swan Statues",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Swan Statues from the supplied decorative items photo range.",
     "description": "Decorative Swan Statues for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2480,7 +2480,7 @@
   {
     "slug": "garden-deer-sculpture-49",
     "name": "Garden Deer Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Garden Deer Sculpture from the supplied decorative items photo range.",
     "description": "Garden Deer Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2494,7 +2494,7 @@
   {
     "slug": "garden-elephant-sculpture-50",
     "name": "Garden Elephant Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Garden Elephant Sculpture from the supplied decorative items photo range.",
     "description": "Garden Elephant Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2508,7 +2508,7 @@
   {
     "slug": "decorative-elephant-set-53",
     "name": "Decorative Elephant Set",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Elephant Set from the supplied decorative items photo range.",
     "description": "Decorative Elephant Set for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2522,7 +2522,7 @@
   {
     "slug": "decorative-deer-sculpture-54",
     "name": "Decorative Deer Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Deer Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Deer Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2536,7 +2536,7 @@
   {
     "slug": "blue-horse-sculpture-58",
     "name": "Blue Horse Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Blue Horse Sculpture from the supplied decorative items photo range.",
     "description": "Blue Horse Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2550,7 +2550,7 @@
   {
     "slug": "blue-bird-sculpture-59",
     "name": "Blue Bird Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Blue Bird Sculpture from the supplied decorative items photo range.",
     "description": "Blue Bird Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2564,7 +2564,7 @@
   {
     "slug": "decorative-bird-sculpture-60",
     "name": "Decorative Bird Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Decorative Bird Sculpture from the supplied decorative items photo range.",
     "description": "Decorative Bird Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2578,7 +2578,7 @@
   {
     "slug": "lotus-fountain-61",
     "name": "Lotus Fountain",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Lotus Fountain from the supplied decorative items photo range.",
     "description": "Lotus Fountain for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2592,7 +2592,7 @@
   {
     "slug": "pink-flamingo-sculpture-62",
     "name": "Pink Flamingo Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Pink Flamingo Sculpture from the supplied decorative items photo range.",
     "description": "Pink Flamingo Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2606,7 +2606,7 @@
   {
     "slug": "blue-fish-sculpture-63",
     "name": "Blue Fish Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Blue Fish Sculpture from the supplied decorative items photo range.",
     "description": "Blue Fish Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2620,7 +2620,7 @@
   {
     "slug": "pink-flamingo-sculpture-65",
     "name": "Pink Flamingo Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Pink Flamingo Sculpture from the supplied decorative items photo range.",
     "description": "Pink Flamingo Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2634,7 +2634,7 @@
   {
     "slug": "metal-decorative-vases-66",
     "name": "Metal Decorative Vases",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Metal Decorative Vases from the supplied decorative items photo range.",
     "description": "Metal Decorative Vases for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2648,7 +2648,7 @@
   {
     "slug": "garden-peacock-sculpture-68",
     "name": "Garden Peacock Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Garden Peacock Sculpture from the supplied decorative items photo range.",
     "description": "Garden Peacock Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2662,7 +2662,7 @@
   {
     "slug": "peacock-sculpture-69",
     "name": "Peacock Sculpture",
-    "category": "accessories-other",
+    "category": "decorative-items",
     "subcategory": "Decorative items",
     "short": "Peacock Sculpture from the supplied decorative items photo range.",
     "description": "Peacock Sculpture for gardens, parks and public spaces. Dimensions, materials and colour options are provided with a quotation.",
@@ -2676,10 +2676,10 @@
   {
     "slug": "basketball-goal-system",
     "name": "Basketball Goal System",
-    "category": "accessories-other",
-    "subcategory": "Sports equipment",
+    "category": "sports-equipment",
+    "subcategory": "Basketball systems",
     "short": "Basketball goal with support frame and backboard.",
-    "description": "Basketball goal system for sports courts. Dimensions and configuration are provided with a quotation.",
+    "description": "Basketball goal with support frame and backboard. Dimensions, materials, colour options and pricing are provided with a quotation.",
     "images": [
       "/images/client-catalog/sports/basketball-system.jpeg"
     ],

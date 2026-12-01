@@ -28,9 +28,9 @@ export function SolutionsGrid() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6 text-white">
-                  <h3 className="font-display text-3xl font-extrabold uppercase italic leading-none">{s.title}</h3>
+                  <h3 className="font-display text-3xl font-bold  leading-none">{s.title}</h3>
                   <p className="mt-2 max-w-xs text-sm text-white/80">{s.short}</p>
-                  <span className="mt-4 inline-flex items-center gap-1 font-display text-lg font-bold uppercase text-sun">
+                  <span className="mt-4 inline-flex items-center gap-1 font-display text-lg font-bold  text-sun">
                     View solution <ArrowUpRight size={20} />
                   </span>
                 </div>

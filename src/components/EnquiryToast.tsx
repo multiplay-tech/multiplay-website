@@ -10,7 +10,7 @@ export function EnquiryToast() {
       {toast && (
         <div className="pointer-events-auto flex items-center gap-4 rounded-full bg-ink px-5 py-3 text-white shadow-lift">
           <span>{toast}</span>
-          <Link href="/enquiry" className="font-display text-lg font-bold uppercase text-sun">
+          <Link href="/enquiry" className="font-display text-lg font-bold  text-sun">
             View list
           </Link>
         </div>

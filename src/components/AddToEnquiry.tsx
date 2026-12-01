@@ -15,7 +15,7 @@ export function AddToEnquiry({
   const { add, has } = useEnquiry();
   const added = has(slug);
   const base =
-    "inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-4 py-2 font-display text-base font-bold uppercase tracking-wide transition-all active:scale-[0.97]";
+    "inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-4 py-2 font-display text-base font-bold tracking-normal transition-all active:scale-[0.97]";
   const style =
     variant === "solid"
       ? added

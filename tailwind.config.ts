@@ -14,8 +14,8 @@ const config: Config = {
         coral: "#FF6B4A",
       },
       fontFamily: {
-        display: ['"Barlow Condensed"', "Impact", "sans-serif"],
-        sans: ['"DM Sans Variable"', "system-ui", "sans-serif"],
+        display: ["var(--font-poppins)", "sans-serif"],
+        sans: ["var(--font-dm-sans)", "sans-serif"],
       },
       boxShadow: {
         lift: "0 24px 60px -20px rgba(11,11,13,0.35)",

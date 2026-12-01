@@ -49,12 +49,12 @@ export function Categories() {
                 )}
                 <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/30 to-transparent" />
                 <div className="relative p-6 text-white">
-                  <span className="mb-3 inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-bold uppercase tracking-wider backdrop-blur">
+                  <span className="mb-3 inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-bold tracking-normalr backdrop-blur">
                     {count > 0 ? `${count} products` : "Catalogue coming soon"}
                   </span>
-                  <h3 className="font-display text-3xl font-extrabold uppercase italic leading-none">{c.name}</h3>
+                  <h3 className="font-display text-3xl font-bold  leading-none">{c.name}</h3>
                   <p className="mt-2 text-sm text-white/80">{c.short}</p>
-                  <span className="mt-4 inline-flex items-center gap-1 font-display text-lg font-bold uppercase text-sun">
+                  <span className="mt-4 inline-flex items-center gap-1 font-display text-lg font-bold  text-sun">
                     Explore <ArrowUpRight size={20} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
                   </span>
                 </div>

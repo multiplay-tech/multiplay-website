@@ -26,7 +26,7 @@ export function Showcase() {
             <MaskReveal key={t.src} className={`group relative overflow-hidden rounded-2xl sm:rounded-3xl ${t.cls}`}>
               <Image src={t.src} alt={t.label} fill sizes="(min-width:768px) 40vw, 50vw" className="object-cover transition-transform duration-700 group-hover:scale-110" />
               <div className="absolute inset-0 flex items-end bg-gradient-to-t from-ink/80 via-transparent to-transparent p-4 opacity-100 transition-opacity duration-500 md:opacity-0 md:group-hover:opacity-100">
-                <span className="font-display text-xl font-bold uppercase italic text-white">{t.label}</span>
+                <span className="font-display text-xl font-bold  text-white">{t.label}</span>
               </div>
             </MaskReveal>
           ))}

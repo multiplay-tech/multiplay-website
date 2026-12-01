@@ -5,7 +5,7 @@ import { Parallax, Reveal, MaskReveal } from "../Motion";
 export function Boundaries() {
   return (
     <section className="relative overflow-hidden bg-ink py-24 text-white sm:py-36">
-      <div aria-hidden className="pointer-events-none absolute -right-20 top-10 select-none font-display text-[22vw] font-extrabold italic uppercase leading-none text-white/[0.04]">
+      <div aria-hidden className="pointer-events-none absolute -right-20 top-10 select-none font-display text-[22vw] font-bold   leading-none text-white/[0.04]">
         Play
       </div>
       <div className="container-x grid items-center gap-14 lg:grid-cols-12">

@@ -82,7 +82,7 @@ export function EnquiryForm({ defaultProjectType = "" }: { defaultProjectType?: 
     return (
       <div className="rounded-3xl bg-white p-8 text-center ring-1 ring-ink/5" role="status">
         <CheckCircle2 className="mx-auto text-leaf" size={52} />
-        <h2 className="mt-4 font-display text-4xl font-extrabold uppercase italic">One last step</h2>
+        <h2 className="mt-4 font-display text-4xl font-bold ">One last step</h2>
         <p className="mx-auto mt-3 max-w-md text-ink/75">
           We opened WhatsApp with your enquiry filled in. <strong>Press send in WhatsApp</strong> to deliver it to us. It has not been sent until you do.
         </p>
@@ -105,7 +105,7 @@ export function EnquiryForm({ defaultProjectType = "" }: { defaultProjectType?: 
     return (
       <div className="rounded-3xl bg-white p-8 ring-1 ring-ink/5" role="alert">
         <AlertCircle className="text-coral" size={44} />
-        <h2 className="mt-3 font-display text-4xl font-extrabold uppercase italic">Not sent yet</h2>
+        <h2 className="mt-3 font-display text-4xl font-bold ">Not sent yet</h2>
         <p className="mt-3 text-ink/75">
           Online submission is not connected yet, so your enquiry has <strong>not</strong> been delivered. Copy the text below and send it to us{mail ? " by email" : ""}.
         </p>

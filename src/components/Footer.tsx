@@ -13,7 +13,7 @@ export function Footer() {
         <div className="md:col-span-4">
           <Image src="/images/brand/logo-round.jpeg" alt={site.name} width={120} height={120} className="h-24 w-24 rounded-full" />
           <p className="mt-5 max-w-sm text-white/70">{site.description}</p>
-          <p className="mt-3 font-display text-lg font-bold uppercase italic text-brand-light">{site.tagline}</p>
+          <p className="mt-3 font-display text-lg font-bold  text-brand-light">{site.tagline}</p>
           {hasWhatsApp && (
             <a
               href={`https://wa.me/${c.whatsapp.replace(/\D/g, "")}`}

@@ -23,7 +23,7 @@ export function WhyUs() {
               <div className={`flex h-full min-h-[240px] flex-col justify-between rounded-3xl p-7 ${p.tone}`}>
                 <p.icon size={40} strokeWidth={1.6} aria-hidden />
                 <div className="mt-10">
-                  <h3 className="font-display text-3xl font-extrabold uppercase italic leading-none">{p.title}</h3>
+                  <h3 className="font-display text-3xl font-bold  leading-none">{p.title}</h3>
                   <p className="mt-3 max-w-sm opacity-85">{p.text}</p>
                 </div>
               </div>

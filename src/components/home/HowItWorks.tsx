@@ -44,11 +44,11 @@ export function HowItWorks() {
             {steps.map(([t, d], i) => (
               <li key={t}>
                 <Reveal delay={0.05} className="relative flex gap-6">
-                  <span className="relative z-10 grid h-14 w-14 shrink-0 place-items-center rounded-full bg-brand font-display text-2xl font-extrabold">
+                  <span className="relative z-10 grid h-14 w-14 shrink-0 place-items-center rounded-full bg-brand font-display text-2xl font-bold">
                     {i + 1}
                   </span>
                   <div className="pt-1">
-                    <h3 className="font-display text-3xl font-bold uppercase italic leading-none">{t}</h3>
+                    <h3 className="font-display text-3xl font-bold  leading-none">{t}</h3>
                     <p className="mt-2 text-white/70">{d}</p>
                   </div>
                 </Reveal>

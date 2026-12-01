@@ -5,7 +5,7 @@
 @layer base {
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
   body { @apply bg-paper text-ink font-sans antialiased overflow-x-hidden; }
-  h1, h2, h3 { font-family: "Barlow Condensed", Impact, sans-serif; }
+  h1, h2, h3 { font-family: var(--font-poppins), sans-serif; letter-spacing: -0.045em; }
   :focus-visible { outline: 3px solid #1F6FEB; outline-offset: 3px; border-radius: 6px; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -14,12 +14,12 @@
 }
 
 @layer components {
-  .display-xl { @apply font-display font-extrabold italic uppercase leading-[0.88] tracking-tight; font-size: clamp(3.6rem, 9.5vw, 8.5rem); }
-  .display-lg { @apply font-display font-extrabold italic uppercase leading-[0.9] tracking-tight; font-size: clamp(2.4rem, 6.5vw, 5.5rem); }
-  .display-md { @apply font-display font-bold italic uppercase leading-[0.95] tracking-tight; font-size: clamp(1.9rem, 4vw, 3.25rem); }
-  .eyebrow { @apply font-display font-bold uppercase tracking-[0.2em] text-sm; }
+  .display-xl { @apply font-display font-bold leading-[0.98] tracking-tight; font-size: clamp(3.6rem, 9.5vw, 8.5rem); }
+  .display-lg { @apply font-display font-bold leading-[1.02] tracking-tight; font-size: clamp(2.4rem, 6.5vw, 5.5rem); }
+  .display-md { @apply font-display font-bold leading-[1.08] tracking-tight; font-size: clamp(1.9rem, 4vw, 3.25rem); }
+  .eyebrow { @apply font-display font-semibold uppercase tracking-[0.16em] text-xs; }
   .container-x { @apply mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-12; }
-  .btn { @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-lg font-bold uppercase tracking-wide transition-all duration-300 active:scale-[0.97]; }
+  .btn { @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-base font-semibold tracking-normal transition-all duration-300 active:scale-[0.97]; }
   .btn-red { @apply bg-brand text-white hover:bg-brand-dark hover:shadow-lift; }
   .btn-dark { @apply bg-ink text-white hover:bg-brand; }
   .btn-light { @apply bg-white text-ink hover:bg-sun; }
