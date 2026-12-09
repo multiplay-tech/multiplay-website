@@ -9,9 +9,6 @@ const icons: Record<CategorySlug, LucideIcon> = {
   "gym-equipment": Dumbbell,
   "pool-slides": Waves,
   "park-furniture": Armchair,
-  "gym-accessories": Wrench,
-  "sports-equipment": Waves,
-  "decorative-items": Blocks,
   "accessories-other": Wrench,
 };
 

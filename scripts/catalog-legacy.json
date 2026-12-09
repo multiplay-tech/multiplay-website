@@ -1,0 +1,1668 @@
+[
+  {
+    "category": "outdoor-play",
+    "name": "Garden Slide",
+    "slug": "garden-slide",
+    "ids": [
+      "U003"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Assisted Dip and Chin Up Station",
+    "slug": "assisted-dip-and-chin-up-station-1",
+    "ids": [
+      "U011"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Butterfly Chest Press Machine",
+    "slug": "butterfly-chest-press-machine-2",
+    "ids": [
+      "U012"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Dumbbell Set",
+    "slug": "dumbbell-set-3",
+    "ids": [
+      "U013"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Indoor Gym Equipment Range",
+    "slug": "indoor-gym-equipment-range-4",
+    "ids": [
+      "U014"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Multi Station Home Gym",
+    "slug": "multi-station-home-gym-5",
+    "ids": [
+      "U015"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Olympic Barbell Rods",
+    "slug": "olympic-barbell-rods-6",
+    "ids": [
+      "U016"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Single Leg Press Station",
+    "slug": "outdoor-single-leg-press-station-7",
+    "ids": [
+      "U017"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Parallel Bar Station",
+    "slug": "outdoor-parallel-bar-station-8",
+    "ids": [
+      "U018"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Pull Up Bar",
+    "slug": "outdoor-pull-up-bar-9",
+    "ids": [
+      "U019"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Sky Walker",
+    "slug": "outdoor-sky-walker-10",
+    "ids": [
+      "U020"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Dumbbells",
+    "slug": "dumbbells-11",
+    "ids": [
+      "U021"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Weight Plates",
+    "slug": "weight-plates-12",
+    "ids": [
+      "U022"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Straight Playground Slide",
+    "slug": "straight-playground-slide-13",
+    "ids": [
+      "U023"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Flat Weight Bench",
+    "slug": "flat-weight-bench-17",
+    "ids": [
+      "U027"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Weight Plates",
+    "slug": "weight-plates-18",
+    "ids": [
+      "U028"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Dumbbell Rack",
+    "slug": "dumbbell-rack-22",
+    "ids": [
+      "U032"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Stationary Exercise Cycle",
+    "slug": "stationary-exercise-cycle-31",
+    "ids": [
+      "U041"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Air Walker Station",
+    "slug": "outdoor-air-walker-station-32",
+    "ids": [
+      "U042"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Indoor Rowing Machine",
+    "slug": "indoor-rowing-machine-37",
+    "ids": [
+      "U047"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Merry-Go-Round",
+    "slug": "outdoor-merry-go-round-58",
+    "ids": [
+      "U047"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Weight Lifting Platform",
+    "slug": "weight-lifting-platform-43",
+    "ids": [
+      "U052"
+    ]
+  },
+  {
+    "category": "park-furniture",
+    "name": "Garden Bench",
+    "slug": "garden-bench-65",
+    "ids": [
+      "U071"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Manual Treadmill",
+    "slug": "manual-treadmill-75",
+    "ids": [
+      "U080"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Multi Seat Spinner",
+    "slug": "outdoor-multi-seat-spinner-230",
+    "ids": [
+      "U083"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Double Slide",
+    "slug": "double-slide-88",
+    "ids": [
+      "U092"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Circular Merry-Go-Round",
+    "slug": "circular-merry-go-round-92",
+    "ids": [
+      "U096"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Air Walker",
+    "slug": "outdoor-air-walker-93",
+    "ids": [
+      "U097"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Four Seat Merry-Go-Round",
+    "slug": "four-seat-merry-go-round-97",
+    "ids": [
+      "U101"
+    ]
+  },
+  {
+    "category": "accessories-other",
+    "name": "Seesaw Seat with Handle",
+    "slug": "seesaw-seat-with-handle-281",
+    "ids": [
+      "U105"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Chest Press Station",
+    "slug": "outdoor-fitness-station-216",
+    "ids": [
+      "U106"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Cross Trainer Station",
+    "slug": "cross-trainer-station",
+    "ids": [
+      "U112"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Rotating Platform",
+    "slug": "outdoor-rotating-platform-110",
+    "ids": [
+      "U113"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Playground Slide",
+    "slug": "outdoor-playground-slide-290",
+    "ids": [
+      "U113"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Cable Crossover Machine",
+    "slug": "outdoor-fitness-equipment-291",
+    "ids": [
+      "U113"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Seated Trainer Station",
+    "slug": "seated-trainer-station",
+    "ids": [
+      "U114"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Duck Rocker Seesaw",
+    "slug": "duck-rocker",
+    "ids": [
+      "U116"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Round Playground Spinner",
+    "slug": "round-playground-spinner-116",
+    "ids": [
+      "U119"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Swing Frame",
+    "slug": "outdoor-swing-frame-119",
+    "ids": [
+      "U122"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Multi Seat Seesaw",
+    "slug": "multi-seat-seesaw-120",
+    "ids": [
+      "U123"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Duck Spring Rider",
+    "slug": "duck-spring-rider-126",
+    "ids": [
+      "U129"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Swing Frame",
+    "slug": "swing-frame-127",
+    "ids": [
+      "U130"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Air Walker",
+    "slug": "outdoor-air-walker-129",
+    "ids": [
+      "U131"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Surf Board Trainer",
+    "slug": "outdoor-surf-board-trainer-131",
+    "ids": [
+      "U133"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Abdominal Bench",
+    "slug": "outdoor-abdominal-bench-132",
+    "ids": [
+      "U133"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Chicken Rider Seesaw",
+    "slug": "chicken-rider-seesaw-133",
+    "ids": [
+      "U133"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Rotary Climber",
+    "slug": "outdoor-rotary-climber-134",
+    "ids": [
+      "U134"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Air Walker Station",
+    "slug": "outdoor-air-walker-station-136",
+    "ids": [
+      "U135"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Climbing Frame",
+    "slug": "climbing-frame-137",
+    "ids": [
+      "U136"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Double Seesaw",
+    "slug": "double-seesaw-138",
+    "ids": [
+      "U137"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Arch Swing Set",
+    "slug": "arch-swing-set-139",
+    "ids": [
+      "U138"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Spiral Tube Slide",
+    "slug": "spiral-tube-slide-140",
+    "ids": [
+      "U139"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Leg Press",
+    "slug": "outdoor-leg-press-142",
+    "ids": [
+      "U141"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Four Seat Merry-Go-Round",
+    "slug": "four-seat-merry-go-round-300",
+    "ids": [
+      "U142"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Air Walker",
+    "slug": "outdoor-air-walker-144",
+    "ids": [
+      "U143"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Tai Chi Wheels",
+    "slug": "outdoor-tai-chi-wheels-146",
+    "ids": [
+      "U144"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Chest Press",
+    "slug": "outdoor-chest-press-148",
+    "ids": [
+      "U146"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Abdominal Bench",
+    "slug": "outdoor-abdominal-bench-151",
+    "ids": [
+      "U147"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Cross Trainer",
+    "slug": "outdoor-cross-trainer-155",
+    "ids": [
+      "U150"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Chin Up Bar",
+    "slug": "outdoor-chin-up-bar-154",
+    "ids": [
+      "U151"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Rower",
+    "slug": "outdoor-rower-157",
+    "ids": [
+      "U152"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Air Walker",
+    "slug": "outdoor-air-walker-158",
+    "ids": [
+      "U153"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Abdominal Bench",
+    "slug": "outdoor-abdominal-bench-162",
+    "ids": [
+      "U157"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Curved Chute Slide",
+    "slug": "curved-chute-slide-163",
+    "ids": [
+      "U158"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Spring Rider Range",
+    "slug": "spring-rider-range-167",
+    "ids": [
+      "U162"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Parallel Bars",
+    "slug": "outdoor-parallel-bars-168",
+    "ids": [
+      "U163"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Seesaw",
+    "slug": "outdoor-seesaw-172",
+    "ids": [
+      "U167"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Merry-Go-Round",
+    "slug": "merry-go-round",
+    "ids": [
+      "U168",
+      "U456"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Seesaw",
+    "slug": "outdoor-seesaw-174",
+    "ids": [
+      "U169"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Bear Spring Rider",
+    "slug": "bear-spring-rider-175",
+    "ids": [
+      "U170"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Horse Spring Rider",
+    "slug": "horse-spring-rider-176",
+    "ids": [
+      "U170"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Curved Slide",
+    "slug": "curved-slide-178",
+    "ids": [
+      "U172"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Double Twister Station",
+    "slug": "double-twister-station-179",
+    "ids": [
+      "U173"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Swing Set",
+    "slug": "outdoor-swing-set-181",
+    "ids": [
+      "U175"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Monkey Bar Climber",
+    "slug": "monkey-bar-climber-183",
+    "ids": [
+      "U177"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Climbing Ladder",
+    "slug": "climbing-ladder-184",
+    "ids": [
+      "U178"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Seesaw",
+    "slug": "outdoor-seesaw-187",
+    "ids": [
+      "U181"
+    ]
+  },
+  {
+    "category": "park-furniture",
+    "name": "Garden Bench",
+    "slug": "garden-bench-189",
+    "ids": [
+      "U183"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Multi-Seat Seesaw",
+    "slug": "multi-seat-seesaw",
+    "ids": [
+      "U183"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Three Seat Seesaw",
+    "slug": "three-seat-seesaw-193",
+    "ids": [
+      "U186"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Double Swing Set",
+    "slug": "double-swing-set",
+    "ids": [
+      "U187"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Duck Spring Rider",
+    "slug": "duck-spring-rider-194",
+    "ids": [
+      "U188"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Spiral Playground Slide",
+    "slug": "spiral-playground-slide-195",
+    "ids": [
+      "U189"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Swing Set",
+    "slug": "outdoor-swing-set-197",
+    "ids": [
+      "U191"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Spring Rider (Horse)",
+    "slug": "spring-rider-horse",
+    "ids": [
+      "U191"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Curved Playground Slide",
+    "slug": "curved-playground-slide-198",
+    "ids": [
+      "U192"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Home Gym Station",
+    "slug": "outdoor-fitness-station-199",
+    "ids": [
+      "U193"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Horse Spring Rider",
+    "slug": "horse-spring-rider-201",
+    "ids": [
+      "U194"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Straight Slide",
+    "slug": "outdoor-straight-slide-202",
+    "ids": [
+      "U195"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Duck Spring Rider",
+    "slug": "duck-spring-rider-200",
+    "ids": [
+      "U196"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Four Seat Merry-Go-Round",
+    "slug": "four-seat-merry-go-round-204",
+    "ids": [
+      "U198"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Duck Spring Rider",
+    "slug": "duck-spring-rider-205",
+    "ids": [
+      "U199"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Playground Climbing Wall",
+    "slug": "playground-climbing-wall-206",
+    "ids": [
+      "U199"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Spiral Slide",
+    "slug": "spiral-slide-207",
+    "ids": [
+      "U200"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Seesaw",
+    "slug": "outdoor-seesaw-208",
+    "ids": [
+      "U200"
+    ]
+  },
+  {
+    "category": "park-furniture",
+    "name": "Park Bench",
+    "slug": "park-bench-212",
+    "ids": [
+      "U204"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Abdominal Bench",
+    "slug": "outdoor-balance-trainer-213",
+    "ids": [
+      "U205"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Rotary Wheel Station",
+    "slug": "outdoor-rotary-wheel-station-215",
+    "ids": [
+      "U207"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Double Slide Set",
+    "slug": "double-slide-set-218",
+    "ids": [
+      "U209"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Chest Press Station",
+    "slug": "outdoor-playground-system-219",
+    "ids": [
+      "U210"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Four Seat Merry-Go-Round",
+    "slug": "four-seat-merry-go-round-221",
+    "ids": [
+      "U212"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Duck Spring Rider",
+    "slug": "duck-spring-rider-222",
+    "ids": [
+      "U213"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Straight Playground Slide",
+    "slug": "straight-playground-slide-223",
+    "ids": [
+      "U214"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Chest Press Station",
+    "slug": "outdoor-fitness-station-224",
+    "ids": [
+      "U215"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Spring Rider Set",
+    "slug": "spring-rider-set-276",
+    "ids": [
+      "U217"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Abdominal Bench",
+    "slug": "outdoor-abdominal-bench-231",
+    "ids": [
+      "U221"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Rotary Wheel Station",
+    "slug": "outdoor-rotary-wheel-station-232",
+    "ids": [
+      "U222"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Tai Chi Wheel",
+    "slug": "outdoor-tai-chi-wheel-233",
+    "ids": [
+      "U222"
+    ]
+  },
+  {
+    "category": "multiplay-systems",
+    "name": "Outdoor Multiplay Structure",
+    "slug": "outdoor-multiplay-structure-237",
+    "ids": [
+      "U226"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Playground Slide",
+    "slug": "playground-slide-238",
+    "ids": [
+      "U227"
+    ]
+  },
+  {
+    "category": "multiplay-systems",
+    "name": "Multiplay Structure with Slides",
+    "slug": "multiplay-structure-with-slides-239",
+    "ids": [
+      "U228"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Indoor Gym Setup",
+    "slug": "indoor-gym-setup-240",
+    "ids": [
+      "U228"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Swing Set",
+    "slug": "outdoor-swing-set-244",
+    "ids": [
+      "U229"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Indoor Leg Press Machine",
+    "slug": "outdoor-climber-with-slide-245",
+    "ids": [
+      "U230"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Climbing Frame",
+    "slug": "outdoor-climbing-frame-247",
+    "ids": [
+      "U230"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Chin Up Bars",
+    "slug": "outdoor-chin-up-bars-248",
+    "ids": [
+      "U231"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Arch Climbing Frame",
+    "slug": "arch-climbing-frame-249",
+    "ids": [
+      "U231"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Merry-Go-Round",
+    "slug": "outdoor-merry-go-round-252",
+    "ids": [
+      "U233"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Weight Lifting Platform",
+    "slug": "weight-lifting-platform-263",
+    "ids": [
+      "U244"
+    ]
+  },
+  {
+    "category": "gym-accessories",
+    "name": "Gym Flooring Tiles",
+    "slug": "gym-flooring-tiles-264",
+    "ids": [
+      "U245"
+    ]
+  },
+  {
+    "category": "pool-slides",
+    "name": "Swimming Pool Slide",
+    "slug": "swimming-pool-slide-277",
+    "ids": [
+      "U256"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Straight Playground Slide",
+    "slug": "straight-playground-slide-278",
+    "ids": [
+      "U257"
+    ]
+  },
+  {
+    "category": "accessories-other",
+    "name": "Seesaw Seat",
+    "slug": "seesaw-seat-279",
+    "ids": [
+      "U258"
+    ]
+  },
+  {
+    "category": "accessories-other",
+    "name": "Rubber Coated Swing Chain",
+    "slug": "rubber-coated-swing-chain-282",
+    "ids": [
+      "U259"
+    ]
+  },
+  {
+    "category": "accessories-other",
+    "name": "Swing Seat without Hook",
+    "slug": "swing-seat-without-hook-280",
+    "ids": [
+      "U260"
+    ]
+  },
+  {
+    "category": "accessories-other",
+    "name": "Swing Hook Assembly",
+    "slug": "swing-hook-assembly-283",
+    "ids": [
+      "U261"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Straight Slide",
+    "slug": "straight-slide-284",
+    "ids": [
+      "U262"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Fitness Trainer",
+    "slug": "outdoor-fitness-trainer-287",
+    "ids": [
+      "U265"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Indoor Multi Gym Machine",
+    "slug": "outdoor-multi-station-293",
+    "ids": [
+      "U269"
+    ]
+  },
+  {
+    "category": "multiplay-systems",
+    "name": "Outdoor Play System",
+    "slug": "outdoor-play-system-294",
+    "ids": [
+      "U270"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Pull Up Bar",
+    "slug": "pull-up-bar-295",
+    "ids": [
+      "U271"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Horizontal Bars",
+    "slug": "outdoor-horizontal-bars-296",
+    "ids": [
+      "U272"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Leg Press Station",
+    "slug": "outdoor-leg-press-station-297",
+    "ids": [
+      "U273"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Playground Slide",
+    "slug": "playground-slide-298",
+    "ids": [
+      "U274"
+    ]
+  },
+  {
+    "category": "multiplay-systems",
+    "name": "Outdoor Playground System",
+    "slug": "outdoor-playground-system-299",
+    "ids": [
+      "U275"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Surf Board Trainer",
+    "slug": "outdoor-surf-board-trainer-301",
+    "ids": [
+      "U276"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Swing Set",
+    "slug": "outdoor-swing-set-302",
+    "ids": [
+      "U277"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Seesaw",
+    "slug": "outdoor-seesaw-303",
+    "ids": [
+      "U278"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Seesaw",
+    "slug": "outdoor-seesaw-304",
+    "ids": [
+      "U279"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Abdominal Bench",
+    "slug": "outdoor-seated-trainer-305",
+    "ids": [
+      "U280"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Swing Set",
+    "slug": "outdoor-swing-set-306",
+    "ids": [
+      "U281"
+    ]
+  },
+  {
+    "category": "outdoor-play",
+    "name": "Outdoor Slide",
+    "slug": "outdoor-slide-307",
+    "ids": [
+      "U282"
+    ]
+  },
+  {
+    "category": "multiplay-systems",
+    "name": "Outdoor Play System",
+    "slug": "outdoor-play-system-328",
+    "ids": [
+      "U303"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Air Walker",
+    "slug": "outdoor-air-walker-349",
+    "ids": [
+      "U303"
+    ]
+  },
+  {
+    "category": "gym-accessories",
+    "name": "Foam Roller",
+    "slug": "foam-roller-336",
+    "ids": [
+      "U311"
+    ]
+  },
+  {
+    "category": "gym-accessories",
+    "name": "Exercise Ball",
+    "slug": "exercise-ball-337",
+    "ids": [
+      "U312"
+    ]
+  },
+  {
+    "category": "gym-accessories",
+    "name": "Ab Roller",
+    "slug": "ab-roller-338",
+    "ids": [
+      "U313"
+    ]
+  },
+  {
+    "category": "gym-accessories",
+    "name": "Push-Up Bars",
+    "slug": "push-up-bars-339",
+    "ids": [
+      "U314"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Air Walker",
+    "slug": "outdoor-air-walker-346",
+    "ids": [
+      "U314"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Dumbbell Set",
+    "slug": "dumbbell-set-340",
+    "ids": [
+      "U315"
+    ]
+  },
+  {
+    "category": "gym-accessories",
+    "name": "Gym Floor Mat",
+    "slug": "gym-floor-mat-341",
+    "ids": [
+      "U316"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Air Walker Station",
+    "slug": "outdoor-air-walker-station-342",
+    "ids": [
+      "U317"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Cross Trainer",
+    "slug": "outdoor-cross-trainer-343",
+    "ids": [
+      "U318"
+    ]
+  },
+  {
+    "category": "gym-equipment",
+    "name": "Multi Gym Machine",
+    "slug": "multi-gym-machine-344",
+    "ids": [
+      "U319"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Tai Chi Wheel Station",
+    "slug": "outdoor-tai-chi-wheel-station-347",
+    "ids": [
+      "U321"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Chin Up Bar",
+    "slug": "outdoor-chin-up-bar-348",
+    "ids": [
+      "U322"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Abdominal Bench",
+    "slug": "outdoor-abdominal-bench-350",
+    "ids": [
+      "U323"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Outdoor Gym Station",
+    "slug": "outdoor-gym-station-353",
+    "ids": [
+      "U326"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Seated Exercise Station",
+    "slug": "seated-exercise-station",
+    "ids": [
+      "U356"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Arm Exercise Station",
+    "slug": "arm-exercise-station",
+    "ids": [
+      "U357"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Horizontal Bar Set",
+    "slug": "horizontal-bar-set",
+    "ids": [
+      "U358"
+    ]
+  },
+  {
+    "category": "outdoor-gym",
+    "name": "Cross Walker Station",
+    "slug": "cross-walker-station",
+    "ids": [
+      "U359"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Elephant Sculpture",
+    "slug": "decorative-elephant-sculpture-2",
+    "ids": [
+      "U361"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Garden Lawn Sculpture",
+    "slug": "garden-lawn-sculpture-3",
+    "ids": [
+      "U362"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Elephant Statue",
+    "slug": "decorative-elephant-statue-4",
+    "ids": [
+      "U363"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Elephant Sculpture",
+    "slug": "decorative-elephant-sculpture-5",
+    "ids": [
+      "U364"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Garden Deer Sculpture",
+    "slug": "garden-deer-sculpture-6",
+    "ids": [
+      "U365"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Fountain",
+    "slug": "decorative-fountain-7",
+    "ids": [
+      "U366"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Statue Set",
+    "slug": "decorative-statue-set-8",
+    "ids": [
+      "U367"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Swan Sculpture",
+    "slug": "decorative-swan-sculpture-9",
+    "ids": [
+      "U368"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Garden Sculpture",
+    "slug": "decorative-garden-sculpture-10",
+    "ids": [
+      "U369"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Swan Pair",
+    "slug": "decorative-swan-pair-11",
+    "ids": [
+      "U370"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Shell Garden Fountain",
+    "slug": "shell-garden-fountain-12",
+    "ids": [
+      "U371"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Figurines",
+    "slug": "decorative-figurines-13",
+    "ids": [
+      "U372"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Outdoor Gateway Sculpture",
+    "slug": "outdoor-gateway-sculpture-15",
+    "ids": [
+      "U374"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Garden Giraffe Sculpture",
+    "slug": "garden-giraffe-sculpture-16",
+    "ids": [
+      "U375"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Elephant Sculpture",
+    "slug": "decorative-elephant-sculpture-42",
+    "ids": [
+      "U375"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Animal Sculpture",
+    "slug": "decorative-animal-sculpture-20",
+    "ids": [
+      "U376"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Giraffe Sculpture",
+    "slug": "decorative-giraffe-sculpture-21",
+    "ids": [
+      "U377"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Cow Sculpture",
+    "slug": "decorative-cow-sculpture-22",
+    "ids": [
+      "U378"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Garden Giraffe Statue",
+    "slug": "garden-giraffe-statue-26",
+    "ids": [
+      "U382"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Blue Giraffe Sculpture",
+    "slug": "blue-giraffe-sculpture-27",
+    "ids": [
+      "U383"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Swan Sculpture",
+    "slug": "decorative-swan-sculpture-32",
+    "ids": [
+      "U388"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Lion Head",
+    "slug": "decorative-lion-head-37",
+    "ids": [
+      "U393"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Deer Sculpture",
+    "slug": "decorative-deer-sculpture-38",
+    "ids": [
+      "U394"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Giraffe Pair",
+    "slug": "decorative-giraffe-pair-39",
+    "ids": [
+      "U395"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Animal Sculpture",
+    "slug": "decorative-animal-sculpture-40",
+    "ids": [
+      "U396"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Garden Sculpture",
+    "slug": "decorative-garden-sculpture-43",
+    "ids": [
+      "U398"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Swan Statues",
+    "slug": "decorative-swan-statues-45",
+    "ids": [
+      "U400"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Garden Deer Sculpture",
+    "slug": "garden-deer-sculpture-49",
+    "ids": [
+      "U403"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Garden Elephant Sculpture",
+    "slug": "garden-elephant-sculpture-50",
+    "ids": [
+      "U404"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Elephant Set",
+    "slug": "decorative-elephant-set-53",
+    "ids": [
+      "U407"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Deer Sculpture",
+    "slug": "decorative-deer-sculpture-54",
+    "ids": [
+      "U408"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Blue Horse Sculpture",
+    "slug": "blue-horse-sculpture-58",
+    "ids": [
+      "U410"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Blue Bird Sculpture",
+    "slug": "blue-bird-sculpture-59",
+    "ids": [
+      "U411"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Decorative Bird Sculpture",
+    "slug": "decorative-bird-sculpture-60",
+    "ids": [
+      "U412"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Lotus Fountain",
+    "slug": "lotus-fountain-61",
+    "ids": [
+      "U413"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Pink Flamingo Sculpture",
+    "slug": "pink-flamingo-sculpture-62",
+    "ids": [
+      "U414"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Blue Fish Sculpture",
+    "slug": "blue-fish-sculpture-63",
+    "ids": [
+      "U415"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Pink Flamingo Sculpture",
+    "slug": "pink-flamingo-sculpture-65",
+    "ids": [
+      "U417"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Metal Decorative Vases",
+    "slug": "metal-decorative-vases-66",
+    "ids": [
+      "U418"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Garden Peacock Sculpture",
+    "slug": "garden-peacock-sculpture-68",
+    "ids": [
+      "U420"
+    ]
+  },
+  {
+    "category": "decorative-items",
+    "name": "Peacock Sculpture",
+    "slug": "peacock-sculpture-69",
+    "ids": [
+      "U421"
+    ]
+  },
+  {
+    "category": "multiplay-systems",
+    "name": "Aeroplane Play Structure",
+    "slug": "aeroplane-play-structure",
+    "ids": [
+      "U448"
+    ]
+  },
+  {
+    "category": "multiplay-systems",
+    "name": "Multiplay Tower System",
+    "slug": "multiplay-tower-system-a",
+    "ids": [
+      "U464",
+      "U472"
+    ]
+  },
+  {
+    "category": "multiplay-systems",
+    "name": "Multiplay Tower System with Tunnel Slide",
+    "slug": "multiplay-tower-system-b",
+    "ids": [
+      "U468"
+    ]
+  },
+  {
+    "category": "multiplay-systems",
+    "name": "Mushroom Canopy Play System",
+    "slug": "mushroom-canopy-play-system",
+    "ids": [
+      "U480"
+    ]
+  },
+  {
+    "category": "sports-equipment",
+    "name": "Basketball Goal System",
+    "slug": "basketball-goal-system",
+    "ids": [
+      "U481"
+    ]
+  }
+]

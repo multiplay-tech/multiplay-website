@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { categories, getCategory } from "@/data/categories";
 import { productsByCategory } from "@/data/products";
 import { PageHero } from "@/components/PageHero";
-import { ProductCard } from "@/components/ProductCard";
+import { CatalogBrowser } from "@/components/CatalogBrowser";
 import { CategoryIcon } from "@/components/CategoryIcon";
 
 type Props = { params: Promise<{ category: string }> };
@@ -50,15 +50,11 @@ export default async function CategoryPage({ params }: Props) {
         </nav>
 
         {items.length > 0 ? (
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {items.map((p, i) => (
-              <ProductCard key={p.slug} product={p} priority={i < 4} />
-            ))}
-          </div>
+          <CatalogBrowser key={c.slug} fixedCategory={c.slug} />
         ) : (
           <div className={`mt-10 grid place-items-center rounded-[2rem] px-6 py-20 text-center ${c.tone}`}>
             <CategoryIcon slug={c.slug} size={72} />
-            <h2 className="mt-5 font-display text-4xl font-bold ">Ask about this range</h2>
+            <h2 className="mt-5 font-display text-4xl font-bold ">Catalogue coming soon</h2>
             <p className="mt-3 max-w-md opacity-90">
               {c.name} is part of our range. Tell us what you need and we will share options and a quotation.
             </p>

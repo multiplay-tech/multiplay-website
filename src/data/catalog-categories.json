@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "outdoor-play",
+    "name": "Outdoor Play Equipment",
+    "short": "Slides, swings, seesaws, riders and climbing equipment.",
+    "blurb": "Slides, swings, seesaws, riders and climbing equipment.",
+    "group": "Outdoor Playground",
+    "tone": "bg-sky text-white",
+    "image": "/images/outdoor-play/double-swing-set-two-seats-suspended-from-arched-frame.jpg"
+  },
+  {
+    "slug": "multiplay-systems",
+    "name": "Multiplay Systems",
+    "short": "Combined play towers, bridges and slides.",
+    "blurb": "Combined play towers, bridges and slides.",
+    "group": "Outdoor Playground",
+    "tone": "bg-coral text-ink",
+    "image": "/images/multiplay-systems/twin-tower-play-system-connected-towers-with-straight-spiral-and-tube-slides.jpg"
+  },
+  {
+    "slug": "outdoor-gym",
+    "name": "Outdoor Gym Equipment",
+    "short": "Post-mounted park fitness stations.",
+    "blurb": "Post-mounted park fitness stations.",
+    "group": "Outdoor Gym & Fitness",
+    "tone": "bg-leaf text-white",
+    "image": "/images/outdoor-gym/outdoor-parallel-bar-station-central-post-supporting-two-curved-handrails.jpg"
+  },
+  {
+    "slug": "indoor-play",
+    "name": "Indoor Play Equipment",
+    "short": "Indoor play and soft play structures.",
+    "blurb": "Indoor play and soft play structures.",
+    "group": "Indoor Playground",
+    "tone": "bg-sun text-ink"
+  },
+  {
+    "slug": "gym-equipment",
+    "name": "Gym Equipment",
+    "short": "Indoor strength machines, benches, racks, cardio and free weights.",
+    "blurb": "Indoor strength machines, benches, racks, cardio and free weights.",
+    "group": "Outdoor Gym & Fitness",
+    "tone": "bg-brand text-white",
+    "image": "/images/gym-equipment/flat-weight-bench.jpg"
+  },
+  {
+    "slug": "pool-slides",
+    "name": "Swimming Pool Slides",
+    "short": "Slides for swimming pools and water play.",
+    "blurb": "Slides for swimming pools and water play.",
+    "group": "Accessories & Other Equipment",
+    "tone": "bg-sky text-white"
+  },
+  {
+    "slug": "park-furniture",
+    "name": "Park Furniture",
+    "short": "Park benches, seating and litter bins.",
+    "blurb": "Park benches, seating and litter bins.",
+    "group": "Park Furniture",
+    "tone": "bg-leaf text-white",
+    "image": "/images/park-furniture/park-bench-slatted-seat-and-back-with-ornate-armrests.jpg"
+  },
+  {
+    "slug": "accessories-other",
+    "name": "Accessories & Other Equipment",
+    "short": "Gym accessories, sports equipment, play components and decorative items.",
+    "blurb": "Gym accessories, sports equipment, play components and decorative items.",
+    "group": "Accessories & Other Equipment",
+    "tone": "bg-ink-mute text-white",
+    "image": "/images/accessories-other/giraffe-sculpture-brown-and-cream-standing-giraffe.jpg"
+  }
+]

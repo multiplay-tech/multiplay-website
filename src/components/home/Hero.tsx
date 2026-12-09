@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { ArrowRight } from "lucide-react";
+import { productBySource } from "@/data/products";
 import { site } from "@/data/site";
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -21,18 +22,7 @@ export function Hero() {
   return (
     <section ref={ref} className="relative isolate flex min-h-[100svh] items-end overflow-hidden bg-ink text-white">
       <motion.div style={reduce ? undefined : { y: bgY }} className="absolute inset-0 -z-20 scale-110">
-        <video
-          className="h-full w-full object-cover"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          aria-hidden="true"
-          tabIndex={-1}
-        >
-          <source src="/videos/hero.mp4" type="video/mp4" />
-        </video>
+        <Image src={productBySource("U544").images[0]} alt={productBySource("U544").name} fill priority sizes="100vw" className="object-cover" />
       </motion.div>
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/70 to-ink/30" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/90 via-ink/40 to-transparent" />

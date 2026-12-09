@@ -1,0 +1,1052 @@
+[
+  {
+    "source": "/products/garden-slide",
+    "destination": "/products/straight-slide-single-green-chute-with-access-ladder",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/assisted-dip-and-chin-up-station-1",
+    "destination": "/products/lat-pulldown-machine-seat-and-overhead-pull-handles-on-weight-stack-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/butterfly-chest-press-machine-2",
+    "destination": "/products/dumbbell-rack-with-dumbbells",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/dumbbell-set-3",
+    "destination": "/products/smith-and-cable-machine-guided-bar-pulley-towers-and-attachments",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/indoor-gym-equipment-range-4",
+    "destination": "/products/smith-and-cable-machine-red-and-black-guided-bar-cable-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/multi-station-home-gym-5",
+    "destination": "/products/leg-extension-machine-seated-machine-with-lower-leg-rollers",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/olympic-barbell-rods-6",
+    "destination": "/products/flat-chest-press-machine-flat-bench-below-red-lever-arms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-single-leg-press-station-7",
+    "destination": "/products/multi-station-gym-bench-guided-bar-and-overhead-cable-attachments",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-parallel-bar-station-8",
+    "destination": "/products/multi-station-gym-red-frame-with-several-seats-and-weight-stacks",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-pull-up-bar-9",
+    "destination": "/products/dumbbell-pair-black-hexagonal-upright-pair",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-sky-walker-10",
+    "destination": "/products/spin-bike-stationary-bike-with-saddle-handlebars-and-enclosed-drive",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/dumbbells-11",
+    "destination": "/products/spin-bike-stationary-bike-with-flywheel-and-adjustable-saddle",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/weight-plates-12",
+    "destination": "/products/outdoor-cross-trainer-standing-pedals-linked-to-upright-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/straight-playground-slide-13",
+    "destination": "/products/outdoor-parallel-bar-station-post-mounted-paired-curved-handrails",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/flat-weight-bench-17",
+    "destination": "/products/seated-chest-press-machine-reclined-seat-and-paired-forward-lever-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/weight-plates-18",
+    "destination": "/products/squat-machine-shoulder-pads-above-angled-standing-platform",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/dumbbell-rack-22",
+    "destination": "/products/smith-machine-guided-bar-with-hooks-inside-tall-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/stationary-exercise-cycle-31",
+    "destination": "/products/spin-bike-stationary-bike-with-saddle-handlebars-and-enclosed-drive",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-air-walker-station-32",
+    "destination": "/products/stair-climber",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/indoor-rowing-machine-37",
+    "destination": "/products/smith-machine-red-frame-with-guided-bar-and-storage-pegs",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-merry-go-round-58",
+    "destination": "/products/smith-machine-red-frame-with-guided-bar-and-storage-pegs",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/weight-lifting-platform-43",
+    "destination": "/products/flat-weight-bench",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/garden-bench-65",
+    "destination": "/products/cable-curl-bar-attachment-angled-handle-with-central-swivel-and-dark-grips",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/manual-treadmill-75",
+    "destination": "/products/merry-go-round-red-circular-platform-with-four-seats",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-multi-seat-spinner-230",
+    "destination": "/products/incline-leg-press-machine-inclined-rails-footplate-and-padded-carriage",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/double-slide-88",
+    "destination": "/products/incline-leg-press-machine-red-inclined-frame-with-footplate-and-padded-seat",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/circular-merry-go-round-92",
+    "destination": "/products/seated-shoulder-press-machine-upright-seat-and-overhead-lever-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-air-walker-93",
+    "destination": "/products/seated-chest-press-machine-yellow-paired-press-arms-around-upright-padded-seat",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/four-seat-merry-go-round-97",
+    "destination": "/products/two-seat-seesaw-single-pivoting-beam-with-red-seats",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/seesaw-seat-with-handle-281",
+    "destination": "/products/prone-leg-curl-machine-horizontal-padded-bench-with-leg-rollers-and-stack",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-fitness-station-216",
+    "destination": "/products/multi-station-gym-several-cable-stacks-seats-and-overhead-bars",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/cross-trainer-station",
+    "destination": "/products/outdoor-cross-trainer-pedals-linked-to-tall-moving-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-rotating-platform-110",
+    "destination": "/products/curved-monkey-bars",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-playground-slide-290",
+    "destination": "/products/curved-monkey-bars",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-fitness-equipment-291",
+    "destination": "/products/curved-monkey-bars",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/seated-trainer-station",
+    "destination": "/products/outdoor-seated-row-station-post-mounted-seat-and-paired-pulling-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/duck-rocker",
+    "destination": "/products/duck-seat-merry-go-round-four-duck-shaped-seats-on-radial-rotating-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/round-playground-spinner-116",
+    "destination": "/products/outdoor-air-walker-two-suspended-pedals-inside-upright-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-swing-frame-119",
+    "destination": "/products/canopy-bench-swing",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/multi-seat-seesaw-120",
+    "destination": "/products/spiral-slide-yellow-spiral-chute-with-access-ladder",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/duck-spring-rider-126",
+    "destination": "/products/seated-chest-press-machine-reclined-seat-and-forward-lever-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/swing-frame-127",
+    "destination": "/products/two-seat-seesaw-single-pivoting-beam-with-red-seats",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-air-walker-129",
+    "destination": "/products/outdoor-shoulder-wheel-station-two-hand-wheels-on-upright-post",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-surf-board-trainer-131",
+    "destination": "/products/outdoor-double-cross-trainer",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-abdominal-bench-132",
+    "destination": "/products/outdoor-double-cross-trainer",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/chicken-rider-seesaw-133",
+    "destination": "/products/outdoor-double-cross-trainer",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-rotary-climber-134",
+    "destination": "/products/outdoor-exercise-rider-saddle-linked-to-handlebar-and-foot-supports",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-air-walker-station-136",
+    "destination": "/products/outdoor-triple-waist-twister-three-standing-discs-around-central-handrail",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/climbing-frame-137",
+    "destination": "/products/outdoor-shoulder-wheel-station-four-hand-wheels-on-central-post",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/double-seesaw-138",
+    "destination": "/products/outdoor-double-chest-press-two-seats-with-paired-lever-arms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/arch-swing-set-139",
+    "destination": "/products/merry-go-round-circular-play-platform-wrapped-for-transport",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/spiral-tube-slide-140",
+    "destination": "/products/outdoor-exercise-rider-seat-with-linked-pull-handle-and-foot-supports",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-leg-press-142",
+    "destination": "/products/outdoor-sit-up-bench-curved-slatted-exercise-bench-with-rollers",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/four-seat-merry-go-round-300",
+    "destination": "/products/outdoor-cross-trainer-standing-pedals-linked-to-tall-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-air-walker-144",
+    "destination": "/products/outdoor-air-walker-and-twister-station",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-tai-chi-wheels-146",
+    "destination": "/products/outdoor-pull-up-and-dip-station",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-chest-press-148",
+    "destination": "/products/outdoor-double-chest-press-two-seats-and-paired-lever-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-abdominal-bench-151",
+    "destination": "/products/outdoor-rowing-station",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-cross-trainer-155",
+    "destination": "/products/adjustable-weight-bench-red-frame-with-adjustable-black-backrest",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-chin-up-bar-154",
+    "destination": "/products/seated-and-standing-waist-twister",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-rower-157",
+    "destination": "/products/seated-chest-press-machine-upright-seat-and-paired-forward-press-levers",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-air-walker-158",
+    "destination": "/products/spiral-slide-blue-spiral-chute-with-red-access-ladder",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-abdominal-bench-162",
+    "destination": "/products/animal-spring-rider-range",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/curved-chute-slide-163",
+    "destination": "/products/monkey-bars-straight-overhead-ladder-and-end-ladders",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/spring-rider-range-167",
+    "destination": "/catalog/outdoor-play",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-parallel-bars-168",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-seesaw-172",
+    "destination": "/products/spiral-slide-yellow-spiral-chute-with-access-ladder",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-seesaw-174",
+    "destination": "/products/duck-spring-rider-blue-duck-shaped-seat-on-coil-spring",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/bear-spring-rider-175",
+    "destination": "/products/wave-slide-yellow-ladder",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/horse-spring-rider-176",
+    "destination": "/products/wave-slide-yellow-ladder",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/curved-slide-178",
+    "destination": "/products/multi-station-gym-several-weight-stacks-seats-and-cable-attachments",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/double-twister-station-179",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-swing-set-181",
+    "destination": "/catalog/outdoor-play",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/monkey-bar-climber-183",
+    "destination": "/products/duck-spring-rider-orange-duck-shaped-spring-rider",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/climbing-ladder-184",
+    "destination": "/products/smith-and-cable-machine-guided-bar-pulley-handles-and-weight-bench",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-seesaw-187",
+    "destination": "/products/double-swing-set-two-suspended-seats-beneath-curved-end-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/garden-bench-189",
+    "destination": "/products/four-seat-seesaw-two-parallel-pivoting-beams-with-four-red-seats",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/multi-seat-seesaw",
+    "destination": "/products/four-seat-seesaw-two-parallel-pivoting-beams-with-four-red-seats",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/three-seat-seesaw-193",
+    "destination": "/products/roller-slide-long-chute-formed-from-coloured-rollers",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/double-swing-set",
+    "destination": "/products/double-swing-set-two-suspended-seats-beneath-curved-end-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/duck-spring-rider-194",
+    "destination": "/products/curved-slide",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/spiral-playground-slide-195",
+    "destination": "/products/six-seat-merry-go-round",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-swing-set-197",
+    "destination": "/products/horse-spring-rider-red-horse-shaped-seat-on-coil-spring",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/spring-rider-horse",
+    "destination": "/products/horse-spring-rider-red-horse-shaped-seat-on-coil-spring",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/curved-playground-slide-198",
+    "destination": "/products/straight-slide-long-blue-chute-with-red-access-ladder",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-fitness-station-199",
+    "destination": "/products/park-bench-range",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/horse-spring-rider-201",
+    "destination": "/products/merry-go-round-round-platform-with-benches-and-white-rails",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-straight-slide-202",
+    "destination": "/products/cat-spring-rider-yellow-cat-shaped-seat-on-spring",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/duck-spring-rider-200",
+    "destination": "/products/climbing-wall-and-rope-net",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/four-seat-merry-go-round-204",
+    "destination": "/products/outdoor-pendulum-station-suspended-double-foot-platform-beneath-handrail",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/duck-spring-rider-205",
+    "destination": "/products/outdoor-exercise-rider-saddle-linked-to-pulling-handle-and-footrests",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/playground-climbing-wall-206",
+    "destination": "/products/outdoor-exercise-rider-saddle-linked-to-pulling-handle-and-footrests",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/spiral-slide-207",
+    "destination": "/products/outdoor-double-chest-press-flower-top",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-seesaw-208",
+    "destination": "/products/outdoor-double-chest-press-flower-top",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/park-bench-212",
+    "destination": "/products/outdoor-parallel-bar-station-fixed-paired-curved-handrails-on-post",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-balance-trainer-213",
+    "destination": "/products/outdoor-shoulder-wheel-station-two-large-hand-wheels-on-upright-post",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-rotary-wheel-station-215",
+    "destination": "/products/outdoor-double-chest-press-two-seats-with-paired-lever-arms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/double-slide-set-218",
+    "destination": "/products/play-tower-with-slides-and-swings-roofed-platform-several-chutes-and-swing-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-playground-system-219",
+    "destination": "/products/play-tower-with-slides-and-swings-roofed-platform-with-three-chutes-and-attached-swings",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/four-seat-merry-go-round-221",
+    "destination": "/products/flat-chest-press-machine-flat-bench-and-paired-red-press-arms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/duck-spring-rider-222",
+    "destination": "/products/seated-shoulder-press-machine-upright-seat-below-paired-high-lever-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/straight-playground-slide-223",
+    "destination": "/products/adjustable-bench-press-station-adjustable-bench-between-tall-bar-supports",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-fitness-station-224",
+    "destination": "/products/incline-chest-press-machine-inclined-backrest-beneath-angled-lever-arms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/spring-rider-set-276",
+    "destination": "/products/seated-shoulder-press-machine-upright-seat-below-angled-lever-arms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-abdominal-bench-231",
+    "destination": "/catalog/gym-equipment",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-rotary-wheel-station-232",
+    "destination": "/products/outdoor-sit-up-bench-curved-slatted-exercise-bench-with-rollers",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-tai-chi-wheel-233",
+    "destination": "/products/outdoor-sit-up-bench-curved-slatted-exercise-bench-with-rollers",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-multiplay-structure-237",
+    "destination": "/products/spiral-slide-blue-spiral-chute-and-red-ladder",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/playground-slide-238",
+    "destination": "/products/double-wave-slide",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/multiplay-structure-with-slides-239",
+    "destination": "/products/outdoor-air-walker-two-suspended-pedals-inside-upright-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/indoor-gym-setup-240",
+    "destination": "/products/outdoor-air-walker-two-suspended-pedals-inside-upright-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-swing-set-244",
+    "destination": "/products/outdoor-exercise-rider-seat-linked-to-handlebar-and-footrests",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-climber-with-slide-245",
+    "destination": "/products/outdoor-double-chest-press-two-seats-and-lever-arms-on-shared-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-climbing-frame-247",
+    "destination": "/products/outdoor-double-chest-press-two-seats-and-lever-arms-on-shared-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-chin-up-bars-248",
+    "destination": "/products/outdoor-cross-trainer-pedals-linked-to-tall-moving-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/arch-climbing-frame-249",
+    "destination": "/products/outdoor-cross-trainer-pedals-linked-to-tall-moving-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-merry-go-round-252",
+    "destination": "/products/merry-go-round-round-platform-with-benches-and-white-rails",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/weight-lifting-platform-263",
+    "destination": "/products/incline-leg-press-machine-inclined-rails-with-seat-footplate-and-plates",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/gym-flooring-tiles-264",
+    "destination": "/products/chest-supported-row-machine-padded-support-above-paired-pulling-levers",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/swimming-pool-slide-277",
+    "destination": "/products/upright-weight-bench-compact-padded-seat-with-upright-backrest",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/straight-playground-slide-278",
+    "destination": "/products/seated-preacher-curl-machine",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/seesaw-seat-279",
+    "destination": "/products/hip-adductor-or-abductor-machine-green-seat",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/rubber-coated-swing-chain-282",
+    "destination": "/products/seated-calf-raise-machine-low-seat-and-knee-pads-over-foot-lever",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/swing-seat-without-hook-280",
+    "destination": "/products/leg-extension-and-curl-machine-seat-with-adjustable-lever-and-leg-rollers",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/swing-hook-assembly-283",
+    "destination": "/products/incline-leg-press-machine-sloped-rails-loaded-plates-and-reclined-seat",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/straight-slide-284",
+    "destination": "/products/indoor-strength-machine-range",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-fitness-trainer-287",
+    "destination": "/products/lat-pulldown-machine-cable-tower-overhead-bar-and-long-padded-seat",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-multi-station-293",
+    "destination": "/products/seesaw-seat",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-play-system-294",
+    "destination": "/products/swing-seat",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/pull-up-bar-295",
+    "destination": "/products/seesaw-seat-with-handle",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-horizontal-bars-296",
+    "destination": "/products/swing-chain",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-leg-press-station-297",
+    "destination": "/products/swing-hanger",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/playground-slide-298",
+    "destination": "/catalog/outdoor-play",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-playground-system-299",
+    "destination": "/products/merry-go-round-red-circular-platform-with-upright-handrails",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-surf-board-trainer-301",
+    "destination": "/products/outdoor-seated-leg-extension",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-swing-set-302",
+    "destination": "/products/outdoor-seated-row-station-twin-back-pads",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-seesaw-303",
+    "destination": "/products/double-swing-set-two-suspended-seats-beneath-curved-end-frame",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-seesaw-304",
+    "destination": "/products/merry-go-round-grey-round-platform-with-green-handrails",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-seated-trainer-305",
+    "destination": "/products/wave-slide-black-ladder",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-swing-set-306",
+    "destination": "/products/bench-swing",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-slide-307",
+    "destination": "/products/smith-and-cable-machine-guided-bar-pulley-towers-and-attachments",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-play-system-328",
+    "destination": "/products/cable-crossover-machine-twin-adjustable-cable-towers-and-overhead-bar",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-air-walker-349",
+    "destination": "/products/cable-crossover-machine-twin-adjustable-cable-towers-and-overhead-bar",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/foam-roller-336",
+    "destination": "/products/incline-leg-press-machine-inclined-rails-with-seat-footplate-and-plates",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/exercise-ball-337",
+    "destination": "/products/pec-deck-machine-compact-seat-between-upright-pivoting-arms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/ab-roller-338",
+    "destination": "/products/leg-extension-and-curl-machine-seated-machine-with-adjustable-roller-lever",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/push-up-bars-339",
+    "destination": "/products/pec-deck-machine-upright-seat-below-paired-pivoting-arms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-air-walker-346",
+    "destination": "/products/pec-deck-machine-upright-seat-below-paired-pivoting-arms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/dumbbell-set-340",
+    "destination": "/products/outdoor-pendulum-station-post-mounted-handrails-and-suspended-foot-platforms",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/gym-floor-mat-341",
+    "destination": "/products/outdoor-seated-and-standing-twister-seat-and-standing-disc-beside-circular-handrail",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-air-walker-station-342",
+    "destination": "/products/seated-row-machine-long-seat-and-cable-linked-pulling-handles",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-cross-trainer-343",
+    "destination": "/catalog/multiplay-systems",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/multi-gym-machine-344",
+    "destination": "/products/multi-station-gym-black-cable-towers-seats-and-several-attachments",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-tai-chi-wheel-station-347",
+    "destination": "/products/lat-pulldown-machine-high-cable-bar-above-seat-and-thigh-rollers",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-chin-up-bar-348",
+    "destination": "/products/prone-leg-curl-machine-long-padded-bench-with-ankle-roller-lever",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-abdominal-bench-350",
+    "destination": "/catalog/pool-slides",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-gym-station-353",
+    "destination": "/products/exercise-mat",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/seated-exercise-station",
+    "destination": "/products/outdoor-seated-leg-press-single-seat-facing-central-foot-supports",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/arm-exercise-station",
+    "destination": "/products/outdoor-parallel-bar-station-central-post-supporting-two-curved-handrails",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/horizontal-bar-set",
+    "destination": "/products/outdoor-horizontal-bar-set",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/cross-walker-station",
+    "destination": "/products/outdoor-double-cross-trainer",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-elephant-sculpture-2",
+    "destination": "/products/elephant-sculpture",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/garden-lawn-sculpture-3",
+    "destination": "/products/reclining-figure-sculpture",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-elephant-statue-4",
+    "destination": "/products/decorative-elephant-sculpture",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-elephant-sculpture-5",
+    "destination": "/products/patterned-elephant-sculpture",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/garden-deer-sculpture-6",
+    "destination": "/products/deer-sculpture-pair-pink-and-pale-purple-standing-deer-figures",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-fountain-7",
+    "destination": "/products/decorative-console-and-mirror",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-statue-set-8",
+    "destination": "/products/decorative-vase-range-several-ornate-painted-pedestal-vases",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-swan-sculpture-9",
+    "destination": "/products/mirrored-decorative-vases",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-garden-sculpture-10",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-swan-pair-11",
+    "destination": "/products/bird-sculpture-set",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/shell-garden-fountain-12",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-figurines-13",
+    "destination": "/products/welcome-figure-sculptures",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/outdoor-gateway-sculpture-15",
+    "destination": "/products/patterned-elephant-sculpture",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/garden-giraffe-sculpture-16",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-elephant-sculpture-42",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-animal-sculpture-20",
+    "destination": "/products/camel-sculpture-pair",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-giraffe-sculpture-21",
+    "destination": "/products/giraffe-sculpture-pair-two-tall-blue-patterned-giraffes",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-cow-sculpture-22",
+    "destination": "/products/cow-and-calf-sculptures",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/garden-giraffe-statue-26",
+    "destination": "/products/giraffe-sculpture-brown-and-cream-standing-giraffe",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/blue-giraffe-sculpture-27",
+    "destination": "/products/giraffe-sculpture-blue-and-white-giraffe-on-base",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-swan-sculpture-32",
+    "destination": "/products/elephant-sculpture-pair-two-grey-elephants-with-raised-trunks",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-lion-head-37",
+    "destination": "/products/lion-head-sculpture",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-deer-sculpture-38",
+    "destination": "/products/deer-sculpture-pair-two-antlered-deer-figures",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-giraffe-pair-39",
+    "destination": "/products/giraffe-sculpture-pair-white-and-purple-long-necked-figures",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-animal-sculpture-40",
+    "destination": "/products/decorative-face-stands",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-garden-sculpture-43",
+    "destination": "/products/mirrored-elephant-sculpture-reflective-elephant-with-raised-trunk",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-swan-statues-45",
+    "destination": "/products/elephant-sculpture-pair-two-white-elephants-with-ornamental-patterns",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/garden-deer-sculpture-49",
+    "destination": "/products/rearing-horse-sculpture",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/garden-elephant-sculpture-50",
+    "destination": "/products/mirrored-elephant-sculpture-reflective-elephant-with-raised-trunk",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-elephant-set-53",
+    "destination": "/products/decorative-elephant-pair",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-deer-sculpture-54",
+    "destination": "/products/deer-sculpture-pair-two-antlered-deer-figures",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/blue-horse-sculpture-58",
+    "destination": "/products/flamingo-sculpture-group-several-blue-bird-figures-on-bases",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/blue-bird-sculpture-59",
+    "destination": "/products/flamingo-sculpture-group-several-blue-bird-figures-on-bases",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/decorative-bird-sculpture-60",
+    "destination": "/products/balloon-shaped-decorative-stands",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/lotus-fountain-61",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/pink-flamingo-sculpture-62",
+    "destination": "/products/flamingo-sculpture-group-pink-reflective-birds-on-white-bases",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/blue-fish-sculpture-63",
+    "destination": "/products/guitar-playing-figure-sculpture",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/pink-flamingo-sculpture-65",
+    "destination": "/products/flamingo-sculpture-group-pink-reflective-birds-on-white-bases",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/metal-decorative-vases-66",
+    "destination": "/products/decorative-vase-range-four-ornate-pedestal-vases",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/garden-peacock-sculpture-68",
+    "destination": "/products/peacock-sculpture-blue-and-green-seated-peacock-figure",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/peacock-sculpture-69",
+    "destination": "/products/peacock-sculpture-tall-blue-and-gold-coloured-peacock-figure",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/aeroplane-play-structure",
+    "destination": "/products/aeroplane-play-system-aircraft-themed-structure-with-slide-and-suspended-swing",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/multiplay-tower-system-a",
+    "destination": "/products/multi-tower-play-system",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/multiplay-tower-system-b",
+    "destination": "/products/multi-tower-play-system",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/mushroom-canopy-play-system",
+    "destination": "/products/twin-tower-play-system-roofed-towers-with-climbing-wall-and-tube-slide",
+    "statusCode": 301
+  },
+  {
+    "source": "/products/basketball-goal-system",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/catalog/gym-accessories",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/catalog/sports-equipment",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  },
+  {
+    "source": "/catalog/decorative-items",
+    "destination": "/catalog/accessories-other",
+    "statusCode": 301
+  }
+]

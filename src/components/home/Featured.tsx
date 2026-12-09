@@ -1,14 +1,11 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { featuredProducts, products } from "@/data/products";
+import { featuredProducts } from "@/data/products";
 import { ProductCard } from "../ProductCard";
 import { Reveal, SplitHeading } from "../Motion";
 
 export function Featured() {
-  const featured = featuredProducts();
-  const categories = ["multiplay-systems", "outdoor-play", "outdoor-gym", "gym-equipment", "park-furniture", "sports-equipment", "decorative-items", "gym-accessories"];
-  const items = categories.map((category) => featured.find((p) => p.category === category)
-    ?? products.find((p) => p.category === category)).filter((p): p is NonNullable<typeof p> => Boolean(p));
+  const items = featuredProducts();
   return (
     <section className="bg-white py-20 sm:py-28">
       <div className="container-x flex flex-col justify-between gap-6 sm:flex-row sm:items-end">

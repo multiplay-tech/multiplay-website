@@ -1,23 +1,17 @@
 import Image from "next/image";
+import { featuredProducts } from "@/data/products";
 import { Reveal, SplitHeading, MaskReveal } from "../Motion";
 
-const tiles = [
-  { src: "/images/systems/tower-a.jpg", label: "Multiplay tower system", cls: "col-span-2 row-span-2" },
-  { src: "/images/outdoor-play/merry-go-round.jpg", label: "Merry-go-round", cls: "col-span-1 row-span-2" },
-  { src: "/images/systems/mushroom.jpg", label: "Mushroom canopy system", cls: "col-span-1 row-span-1" },
-  { src: "/images/outdoor-play/merry-red.jpg", label: "Classic merry-go-round", cls: "col-span-1 row-span-1" },
-  { src: "/images/systems/aeroplane.jpg", label: "Aeroplane play structure", cls: "col-span-2 row-span-1" },
-  { src: "/images/systems/tower-b.jpg", label: "Tower system with tunnel slide", cls: "col-span-2 row-span-1" },
-];
+const tiles = featuredProducts().map((p,i) => ({src:p.images[0],label:p.name,cls:i===0?"col-span-2 row-span-2":"col-span-1 row-span-1"}));
 
 export function Showcase() {
   return (
     <section className="bg-white py-20 sm:py-28">
       <div className="container-x">
         <Reveal>
-          <p className="eyebrow text-brand">Project showcase</p>
+          <p className="eyebrow text-brand">Equipment showcase</p>
         </Reveal>
-        <SplitHeading text="Seen in the field" className="display-lg mt-3" />
+        <SplitHeading text="Explore the range" className="display-lg mt-3" />
         <Reveal>
           <p className="mt-4 max-w-xl text-ink/70">Equipment photographs supplied by Multiplay &amp; Equipments.</p>
         </Reveal>
