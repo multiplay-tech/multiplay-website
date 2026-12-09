@@ -7,6 +7,7 @@ import { getProduct, products, relatedProducts } from "@/data/products";
 import { ProductGallery } from "@/components/ProductGallery";
 import { AddToEnquiry } from "@/components/AddToEnquiry";
 import { ProductCard } from "@/components/ProductCard";
+import { equipmentLabels, muscleLabels } from "@/data/gym-classification";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -46,6 +47,18 @@ export default async function ProductPage({ params }: Props) {
             <span className="eyebrow text-brand">{cat?.name}</span>
             <h1 className="display-md mt-2">{p.name}</h1>
             <p className="mt-4 text-lg text-ink/75">{p.description}</p>
+
+            {p.gym?.status === "classified" && <dl className="mt-5 space-y-2 text-sm">
+              <div className="flex flex-wrap gap-x-3">
+                <dt className="font-semibold">Equipment type</dt>
+                <dd><Link href={`/catalog/gym-equipment?equipment=${p.gym.equipmentType}`}
+                  className="text-brand underline underline-offset-4">{equipmentLabels[p.gym.equipmentType]}</Link></dd>
+              </div>
+              {p.gym.muscleGroups.length > 0 && <div className="flex flex-wrap gap-x-3">
+                <dt className="font-semibold">Training focus</dt>
+                <dd>{p.gym.muscleGroups.map(group => muscleLabels[group]).join(", ")}</dd>
+              </div>}
+            </dl>}
 
             <dl className="mt-8 divide-y divide-ink/10 rounded-2xl bg-white ring-1 ring-ink/5">
               {(p.specs?.length

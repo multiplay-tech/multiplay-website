@@ -1,3 +1,5 @@
+import { isGymClassification, type GymClassification } from './gym-classification';
+
 export const categorySlugs = ['outdoor-play', 'multiplay-systems', 'outdoor-gym', 'indoor-play', 'gym-equipment', 'pool-slides', 'park-furniture', 'accessories-other'] as const;
 export type CategorySlug = typeof categorySlugs[number];
 export type ProductImage = { src: string; sourceId: string; width: number; height: number; hash: string; sourceHash: string; lowRes: boolean; issues: string };
@@ -6,6 +8,7 @@ export type Product = {
   short: string; description: string; images: string[]; imageMeta: ProductImage[];
   sourceId: string; sourceIds: string[]; confidence: 'high' | 'medium'; lowRes: boolean;
   featured: boolean; shot: 'studio' | 'photo'; specs: { label: string; value: string }[];
+  gym?: GymClassification;
 };
 const object = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null;
 const strings = (v: unknown): v is string[] => Array.isArray(v) && v.every(x => typeof x === 'string');
@@ -14,6 +17,7 @@ function isProduct(v: unknown): v is Product {
   if (!object(v)) return false;
   if (!['slug','name','short','description','sourceId'].every(k => typeof v[k] === 'string' && v[k].length > 0)) return false;
   if (!isCategorySlug(v.category) || !strings(v.images) || !v.images.length || !strings(v.sourceIds) || !v.sourceIds.includes(String(v.sourceId))) return false;
+  if (v.gym !== undefined && (v.category !== 'gym-equipment' || !isGymClassification(v.gym))) return false;
   if (!['high','medium'].includes(String(v.confidence)) || !['photo','studio'].includes(String(v.shot)) || typeof v.featured !== 'boolean' || typeof v.lowRes !== 'boolean') return false;
   if (v.tag !== undefined && typeof v.tag !== 'string') return false;
   if (!Array.isArray(v.specs) || !v.specs.every(s => object(s) && typeof s.label === 'string' && typeof s.value === 'string')) return false;

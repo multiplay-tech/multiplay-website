@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "U001",
+    "slug": "dumbbell-pair-black-hexagonal-flat-pair",
+    "name": "Dumbbell Pair (Black Hexagonal, Flat Pair)",
+    "primaryImage": "/images/gym-equipment/dumbbell-pair-black-hexagonal-flat-pair.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": "CORECAP FITNESS.pdf",
+    "sourcePage": 33,
+    "visualIdentification": "Pair of fixed hex dumbbells",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U001: Two fixed hexagonal dumbbells",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U002",
+    "slug": "weight-plate-set",
+    "name": "Weight Plate Set",
+    "primaryImage": "/images/gym-equipment/weight-plate-set.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Three loose grip plates",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U002: Three hand-grip weight plates",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U004",
+    "slug": "seated-row-machine-low-seat-and-cable-row-frame",
+    "name": "Seated Row Machine (Low seat and cable row frame)",
+    "primaryImage": "/images/gym-equipment/seated-row-machine-low-seat-and-cable-row-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Low pulley and seat on blue weight-stack frame",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U004: Low seat and cable row frame",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U005",
+    "slug": "seated-leg-press-machine",
+    "name": "Seated Leg Press Machine",
+    "primaryImage": "/images/gym-equipment/seated-leg-press-machine.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Padded seat faces leg press platform; loading mechanism partly obscured",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U005: Seat facing large inclined foot platform",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U006",
+    "slug": "cable-crossover-machine-twin-adjustable-cable-towers-and-overhead-bar",
+    "name": "Cable Crossover Machine (Twin adjustable cable towers and overhead bar)",
+    "primaryImage": "/images/gym-equipment/cable-crossover-machine-twin-adjustable-cable-towers-and-overhead-bar.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/cable-crossover-machine-twin-adjustable-cable-towers-and-overhead-bar-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Twin adjustable pulleys on linked stack towers",
+    "equipmentType": "functional-trainers",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U006: Twin adjustable cable towers and overhead bar",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U007",
+    "slug": "adjustable-weight-bench-padded-two-part-bench-with-adjustment-frame",
+    "name": "Adjustable Weight Bench (Padded two-part bench with adjustment frame)",
+    "primaryImage": "/images/gym-equipment/adjustable-weight-bench-padded-two-part-bench-with-adjustment-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Split pad and ladder adjustment",
+    "equipmentType": "benches",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U007: Padded two-part bench with adjustment frame",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U008",
+    "slug": "weight-plate-pair",
+    "name": "Weight Plate Pair",
+    "primaryImage": "/images/gym-equipment/weight-plate-pair.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Pair of loose hand-grip weight plates",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U008: Two round hand-grip plates",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U009",
+    "slug": "smith-and-cable-machine-guided-bar-inside-cable-frame",
+    "name": "Smith and Cable Machine (Guided bar inside cable frame)",
+    "primaryImage": "/images/gym-equipment/smith-and-cable-machine-guided-bar-inside-cable-frame.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/smith-and-cable-machine-guided-bar-inside-cable-frame-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Guided horizontal bar inside cable rack",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U009: Guided bar inside cable frame",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U011",
+    "slug": "lat-pulldown-machine-seat-and-overhead-pull-handles-on-weight-stack-frame",
+    "name": "Lat Pulldown Machine (Seat and overhead pull handles on weight-stack frame)",
+    "primaryImage": "/images/gym-equipment/lat-pulldown-machine-seat-and-overhead-pull-handles-on-weight-stack-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Overhead pulling station with seat and stack",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U011: Seat and overhead pull handles on weight-stack frame",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U012",
+    "slug": "dumbbell-rack-with-dumbbells",
+    "name": "Dumbbell Rack with Dumbbells",
+    "primaryImage": "/images/gym-equipment/dumbbell-rack-with-dumbbells.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Tiered dumbbell storage rack shown stocked",
+    "equipmentType": "storage-racks",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U012: Tiered storage rack with several dumbbell pairs",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U282",
+    "slug": "smith-and-cable-machine-guided-bar-pulley-towers-and-attachments",
+    "name": "Smith and Cable Machine (Guided bar, pulley towers and attachments)",
+    "primaryImage": "/images/gym-equipment/smith-and-cable-machine-guided-bar-pulley-towers-and-attachments.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/smith-and-cable-machine-guided-bar-pulley-towers-and-attachments-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Guided bar, catches and tall cable towers",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U282: Guided bar, pulley towers and attachments",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U036",
+    "slug": "smith-and-cable-machine-red-and-black-guided-bar-cable-frame",
+    "name": "Smith and Cable Machine (Red and black guided-bar cable frame)",
+    "primaryImage": "/images/gym-equipment/smith-and-cable-machine-red-and-black-guided-bar-cable-frame.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/smith-and-cable-machine-red-and-black-guided-bar-cable-frame-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Guided bar inside red-and-black rack",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U036: Red and black guided-bar cable frame",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U015",
+    "slug": "leg-extension-machine-seated-machine-with-lower-leg-rollers",
+    "name": "Leg Extension Machine (Seated machine with lower-leg rollers)",
+    "primaryImage": "/images/gym-equipment/leg-extension-machine-seated-machine-with-lower-leg-rollers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Seated leg extension lever and visible loading peg",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U015: Seated machine with lower-leg rollers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U050",
+    "slug": "flat-chest-press-machine-flat-bench-below-red-lever-arms",
+    "name": "Flat Chest Press Machine (Flat bench below red lever arms)",
+    "primaryImage": "/images/gym-equipment/flat-chest-press-machine-flat-bench-below-red-lever-arms.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/flat-chest-press-machine-flat-bench-below-red-lever-arms-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Flat bench with pivoting press arms and external loading points",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U050: Flat bench below red lever arms",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U017",
+    "slug": "multi-station-gym-bench-guided-bar-and-overhead-cable-attachments",
+    "name": "Multi-Station Gym (Bench, guided bar and overhead cable attachments)",
+    "primaryImage": "/images/gym-equipment/multi-station-gym-bench-guided-bar-and-overhead-cable-attachments.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Combined guided bar, bench and multiple cable positions",
+    "equipmentType": "multi-station-gyms",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U017: Bench, guided bar and overhead cable attachments",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U018",
+    "slug": "multi-station-gym-red-frame-with-several-seats-and-weight-stacks",
+    "name": "Multi-Station Gym (Red frame with several seats and weight stacks)",
+    "primaryImage": "/images/gym-equipment/multi-station-gym-red-frame-with-several-seats-and-weight-stacks.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Several distinct stations around red stack towers",
+    "equipmentType": "multi-station-gyms",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U018: Red frame with several seats and weight stacks",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U019",
+    "slug": "dumbbell-pair-black-hexagonal-upright-pair",
+    "name": "Dumbbell Pair (Black Hexagonal, Upright Pair)",
+    "primaryImage": "/images/gym-equipment/dumbbell-pair-black-hexagonal-upright-pair.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Two fixed hex dumbbells, one upright",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U019: Two fixed hexagonal dumbbells",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U020",
+    "slug": "spin-bike-stationary-bike-with-saddle-handlebars-and-enclosed-drive",
+    "name": "Spin Bike (Stationary bike with saddle, handlebars and enclosed drive)",
+    "primaryImage": "/images/gym-equipment/spin-bike-stationary-bike-with-saddle-handlebars-and-enclosed-drive.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/spin-bike-stationary-bike-with-saddle-handlebars-and-enclosed-drive-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Enclosed drive, cranks, saddle and handlebar",
+    "equipmentType": "cardio-equipment",
+    "muscleGroups": [
+      "cardio"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U020: Stationary bike with saddle, handlebars and enclosed drive",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U021",
+    "slug": "spin-bike-stationary-bike-with-flywheel-and-adjustable-saddle",
+    "name": "Spin Bike (Stationary bike with flywheel and adjustable saddle)",
+    "primaryImage": "/images/gym-equipment/spin-bike-stationary-bike-with-flywheel-and-adjustable-saddle.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Exposed flywheel stationary bike",
+    "equipmentType": "cardio-equipment",
+    "muscleGroups": [
+      "cardio"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U021: Stationary bike with flywheel and adjustable saddle",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U025",
+    "slug": "multi-station-gym-yellow-frame-with-several-seats-and-cable-stacks",
+    "name": "Multi-Station Gym (Yellow frame with several seats and cable stacks)",
+    "primaryImage": "/images/gym-equipment/multi-station-gym-yellow-frame-with-several-seats-and-cable-stacks.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Yellow connected weight towers and several seats",
+    "equipmentType": "multi-station-gyms",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U025: Yellow frame with several seats and cable stacks",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U026",
+    "slug": "adjustable-cable-pulley-machine",
+    "name": "Adjustable Cable Pulley Machine",
+    "primaryImage": "/images/gym-equipment/adjustable-cable-pulley-machine.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": "corecap 2.pdf",
+    "sourcePage": 18,
+    "visualIdentification": "One stack tower with adjustable height pulley, same configuration as corecap 2 page 18",
+    "equipmentType": "functional-trainers",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U026: Single weight stack with adjustable cable outlet",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U027",
+    "slug": "seated-chest-press-machine-reclined-seat-and-paired-forward-lever-handles",
+    "name": "Seated Chest Press Machine (Reclined seat and paired forward lever handles)",
+    "primaryImage": "/images/gym-equipment/seated-chest-press-machine-reclined-seat-and-paired-forward-lever-handles.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Inclined seat and paired press levers with external loading peg",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U027: Reclined seat and paired forward lever handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U028",
+    "slug": "squat-machine-shoulder-pads-above-angled-standing-platform",
+    "name": "Squat Machine (Shoulder pads above angled standing platform)",
+    "primaryImage": "/images/gym-equipment/squat-machine-shoulder-pads-above-angled-standing-platform.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Angled foot platform, shoulder pads and plate loading posts",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs",
+      "glutes"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U028: Shoulder pads above angled standing platform",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U029",
+    "slug": "incline-chest-press-machine-angled-bench-beneath-paired-lever-arms",
+    "name": "Incline Chest Press Machine (Angled bench beneath paired lever arms)",
+    "primaryImage": "/images/gym-equipment/incline-chest-press-machine-angled-bench-beneath-paired-lever-arms.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Press bench under paired lever arms; resistance cannot be isolated visually",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U029: Angled bench beneath paired lever arms",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U030",
+    "slug": "lat-pulldown-machine-long-overhead-bar-cable-tower-and-seat",
+    "name": "Lat Pulldown Machine (Long overhead bar, cable tower and seat)",
+    "primaryImage": "/images/gym-equipment/lat-pulldown-machine-long-overhead-bar-cable-tower-and-seat.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Long pulldown bar on dedicated black stack tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U030: Long overhead bar, cable tower and seat",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U031",
+    "slug": "lat-pulldown-machine-overhead-bar-seat-and-thigh-pads",
+    "name": "Lat Pulldown Machine (Overhead bar, seat and thigh pads)",
+    "primaryImage": "/images/gym-equipment/lat-pulldown-machine-overhead-bar-seat-and-thigh-pads.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Overhead cable bar, thigh pads and stack",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U031: Overhead bar, seat and thigh pads",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U032",
+    "slug": "smith-machine-guided-bar-with-hooks-inside-tall-frame",
+    "name": "Smith Machine (Guided bar with hooks inside tall frame)",
+    "primaryImage": "/images/gym-equipment/smith-machine-guided-bar-with-hooks-inside-tall-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Guided bar and racking points on tall frame",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U032: Guided bar with hooks inside tall frame",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U033",
+    "slug": "weightlifting-platform",
+    "name": "Weightlifting Platform",
+    "primaryImage": "/images/gym-equipment/weightlifting-platform.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/weightlifting-platform-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Flat freestanding lifting platform without an exercise mechanism",
+    "equipmentType": "gym-accessories",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U033: Rectangular lifting platform with contrasting centre",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U034",
+    "slug": "adjustable-bench-press-station-adjustable-bench-between-barbell-supports",
+    "name": "Adjustable Bench Press Station (Adjustable bench between barbell supports)",
+    "primaryImage": "/images/gym-equipment/adjustable-bench-press-station-adjustable-bench-between-barbell-supports.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Adjustable bench integrated with barbell uprights",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U034: Adjustable bench between barbell supports",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U035",
+    "slug": "dumbbell-set-several-shiny-fixed-dumbbells",
+    "name": "Dumbbell Set (Several shiny fixed dumbbells)",
+    "primaryImage": "/images/gym-equipment/dumbbell-set-several-shiny-fixed-dumbbells.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Loose fixed chrome dumbbells",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U035: Several shiny fixed dumbbells",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U037",
+    "slug": "seated-shoulder-press-machine-upright-seat-and-overhead-lever-handles",
+    "name": "Seated Shoulder Press Machine (Upright seat and overhead lever handles)",
+    "primaryImage": "/images/gym-equipment/seated-shoulder-press-machine-upright-seat-and-overhead-lever-handles.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/seated-shoulder-press-machine-upright-seat-and-overhead-lever-handles-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "High press handles with direct pivot arms and loading pegs",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "shoulders"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U037: Upright seat and overhead lever handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U038",
+    "slug": "incline-chest-press-machine-inclined-seat-and-paired-press-arms",
+    "name": "Incline Chest Press Machine (Inclined seat and paired press arms)",
+    "primaryImage": "/images/gym-equipment/incline-chest-press-machine-inclined-seat-and-paired-press-arms.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Incline pad and linked press arms; dark view obscures resistance",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U038: Inclined seat and paired press arms",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U040",
+    "slug": "back-extension-bench-inclined-torso-pad-with-lower-leg-supports",
+    "name": "Back Extension Bench (Inclined torso pad with lower leg supports)",
+    "primaryImage": "/images/gym-equipment/back-extension-bench-inclined-torso-pad-with-lower-leg-supports.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Torso pad and lower-leg anchors on angled platform",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "core"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U040: Inclined torso pad with lower leg supports",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U042",
+    "slug": "stair-climber",
+    "name": "Stair Climber",
+    "primaryImage": "/images/gym-equipment/stair-climber.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Moving staircase with handrails and console",
+    "equipmentType": "cardio-equipment",
+    "muscleGroups": [
+      "cardio"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U042: Rotating staircase machine with handrails and console",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U043",
+    "slug": "decline-sit-up-bench-sloping-bench-with-raised-leg-rollers",
+    "name": "Decline Sit-Up Bench (Sloping bench with raised leg rollers)",
+    "primaryImage": "/images/gym-equipment/decline-sit-up-bench-sloping-bench-with-raised-leg-rollers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Declined pad with paired ankle rollers",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "core"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U043: Sloping bench with raised leg rollers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U044",
+    "slug": "decline-sit-up-bench-angled-padded-bench-with-ankle-rollers",
+    "name": "Decline Sit-Up Bench (Angled padded bench with ankle rollers)",
+    "primaryImage": "/images/gym-equipment/decline-sit-up-bench-angled-padded-bench-with-ankle-rollers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Angled sit-up pad and anchor rollers",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "core"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U044: Angled padded bench with ankle rollers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U045",
+    "slug": "preacher-curl-machine",
+    "name": "Preacher Curl Machine",
+    "primaryImage": "/images/gym-equipment/preacher-curl-machine.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Preacher pad with linked curl arm and horizontal loading sleeve",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "biceps"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U045: Angled arm pad above lever handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U046",
+    "slug": "seated-shoulder-press-machine-upright-seat-below-two-overhead-lever-arms",
+    "name": "Seated Shoulder Press Machine (Upright seat below two overhead lever arms)",
+    "primaryImage": "/images/gym-equipment/seated-shoulder-press-machine-upright-seat-below-two-overhead-lever-arms.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Overhead press arms with loading sleeves and upright seat",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "shoulders"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U046: Upright seat below two overhead lever arms",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U047",
+    "slug": "smith-machine-red-frame-with-guided-bar-and-storage-pegs",
+    "name": "Smith Machine (Red frame with guided bar and storage pegs)",
+    "primaryImage": "/images/gym-equipment/smith-machine-red-frame-with-guided-bar-and-storage-pegs.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Red frame with guided bar and plate storage",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U047: Red frame with guided bar and storage pegs",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U049",
+    "slug": "barbell-storage-rack",
+    "name": "Barbell Storage Rack",
+    "primaryImage": "/images/gym-equipment/barbell-storage-rack.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Several parallel bars stored at shallow staggered heights",
+    "equipmentType": "storage-racks",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U049: Upright rack holding several straight bars",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U051",
+    "slug": "squat-machine-shoulder-and-back-pads-above-angled-foot-platform",
+    "name": "Squat Machine (Shoulder and back pads above angled foot platform)",
+    "primaryImage": "/images/gym-equipment/squat-machine-shoulder-and-back-pads-above-angled-foot-platform.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Squat foot platform, shoulder pads and side loading projections",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs",
+      "glutes"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U051: Shoulder and back pads above angled foot platform",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U052",
+    "slug": "flat-weight-bench",
+    "name": "Flat Weight Bench",
+    "primaryImage": "/images/gym-equipment/flat-weight-bench.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Flat padded platform on two supports",
+    "equipmentType": "benches",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U052: Single flat padded bench",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U053",
+    "slug": "adjustable-weight-bench-raised-backrest-and-lower-leg-rollers",
+    "name": "Adjustable Weight Bench (Raised backrest and lower leg rollers)",
+    "primaryImage": "/images/gym-equipment/adjustable-weight-bench-raised-backrest-and-lower-leg-rollers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Adjustable backrest above roller support",
+    "equipmentType": "benches",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U053: Raised backrest and lower leg rollers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U056",
+    "slug": "flat-bench-press-station-flat-bench-between-barbell-supports",
+    "name": "Flat Bench Press Station (Flat bench between barbell supports)",
+    "primaryImage": "/images/gym-equipment/flat-bench-press-station-flat-bench-between-barbell-supports.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Flat press bench and paired bar supports",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U056: Flat bench between barbell supports",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U057",
+    "slug": "incline-bench-press-station-inclined-bench-between-barbell-supports",
+    "name": "Incline Bench Press Station (Inclined bench between barbell supports)",
+    "primaryImage": "/images/gym-equipment/incline-bench-press-station-inclined-bench-between-barbell-supports.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Incline press pad between bar uprights",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U057: Inclined bench between barbell supports",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U058",
+    "slug": "flat-bench-press-station-flat-bench-with-racked-barbell-and-plates",
+    "name": "Flat Bench Press Station (Flat bench with racked barbell and plates)",
+    "primaryImage": "/images/gym-equipment/flat-bench-press-station-flat-bench-with-racked-barbell-and-plates.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Flat press bench with racked barbell",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U058: Flat bench with racked barbell and plates",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U059",
+    "slug": "decline-bench-press-station",
+    "name": "Decline Bench Press Station",
+    "primaryImage": "/images/gym-equipment/decline-bench-press-station.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Lowered bench with leg rollers and racked bar",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U059: Sloping bench with ankle rollers and racked barbell",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U060",
+    "slug": "incline-bench-press-station-inclined-bench-with-separate-upright-supports",
+    "name": "Incline Bench Press Station (Inclined bench with separate upright supports)",
+    "primaryImage": "/images/gym-equipment/incline-bench-press-station-inclined-bench-with-separate-upright-supports.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Incline bench in dedicated barbell press frame",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U060: Inclined bench with separate upright supports",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U061",
+    "slug": "seated-calf-raise-machine-seat-knee-pad-and-low-foot-lever",
+    "name": "Seated Calf Raise Machine (Seat, knee pad and low foot lever)",
+    "primaryImage": "/images/gym-equipment/seated-calf-raise-machine-seat-knee-pad-and-low-foot-lever.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Knee pad and foot lever suggest seated calf raise; loading is unclear",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U061: Seat, knee pad and low foot lever",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U062",
+    "slug": "manual-treadmill-with-exercise-attachments",
+    "name": "Manual Treadmill with Exercise Attachments",
+    "primaryImage": "/images/gym-equipment/manual-treadmill-with-exercise-attachments.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Sloped manual running belt and upright grips",
+    "equipmentType": "cardio-equipment",
+    "muscleGroups": [
+      "cardio"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U062: Sloping treadmill with upright handles and side attachments",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U063",
+    "slug": "smith-machine-green-and-black-frame-with-guided-bar",
+    "name": "Smith Machine (Green and black frame with guided bar)",
+    "primaryImage": "/images/gym-equipment/smith-machine-green-and-black-frame-with-guided-bar.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Green guided-bar frame with vertical rails",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U063: Green and black frame with guided bar",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U064",
+    "slug": "pec-deck-machine-yellow-arms",
+    "name": "Pec Deck Machine (Yellow Arms)",
+    "primaryImage": "/images/gym-equipment/pec-deck-machine-yellow-arms.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Paired pec fly arms and integrated stack",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U064: Upright seat between paired pivoting arms",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U067",
+    "slug": "indoor-gym-installation",
+    "name": "Indoor Gym Installation",
+    "primaryImage": "/images/gym-equipment/indoor-gym-installation.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Installation overview with multiple separate products",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U067: Room containing many strength machines",
+    "discrepancy": "Photo shows a room of equipment rather than one identifiable unit",
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U068",
+    "slug": "lat-pulldown-machine-overhead-bar-weight-stack-and-padded-seat",
+    "name": "Lat Pulldown Machine (Overhead bar, weight stack and padded seat)",
+    "primaryImage": "/images/gym-equipment/lat-pulldown-machine-overhead-bar-weight-stack-and-padded-seat.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Overhead pull lever and thigh supports at stack",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U068: Overhead bar, weight stack and padded seat",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U072",
+    "slug": "multi-grip-barbell",
+    "name": "Multi-Grip Barbell",
+    "primaryImage": "/images/gym-equipment/multi-grip-barbell.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Loose bar with enclosed multi-grip frame",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U072: Rectangular bar with several internal handgrips",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U073",
+    "slug": "preacher-curl-station",
+    "name": "Preacher Curl Station",
+    "primaryImage": "/images/gym-equipment/preacher-curl-station.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Angled preacher pad, but seat and loading mechanism are unclear",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U073: Padded arm support above compact weight stack",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U076",
+    "slug": "multi-station-gym-white-frame-with-several-seats-and-cable-stacks",
+    "name": "Multi-Station Gym (White frame with several seats and cable stacks)",
+    "primaryImage": "/images/gym-equipment/multi-station-gym-white-frame-with-several-seats-and-cable-stacks.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/multi-station-gym-white-frame-with-several-seats-and-cable-stacks-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "One interconnected white gym with multiple stations",
+    "equipmentType": "multi-station-gyms",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U076: White frame with several seats and cable stacks",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U077",
+    "slug": "hip-adductor-or-abductor-machine-grey-frame",
+    "name": "Hip Adductor or Abductor Machine (Grey Frame)",
+    "primaryImage": "/images/gym-equipment/hip-adductor-or-abductor-machine-grey-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Selectable stack and padded thigh arms; inward versus outward loading unclear",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U077: Seated machine with paired thigh pads",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U081",
+    "slug": "cable-crossover-machine-two-weight-stacks-and-adjustable-pulley-columns",
+    "name": "Cable Crossover Machine (Two weight stacks and adjustable pulley columns)",
+    "primaryImage": "/images/gym-equipment/cable-crossover-machine-two-weight-stacks-and-adjustable-pulley-columns.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Two pulley columns and adjustable grips",
+    "equipmentType": "functional-trainers",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U081: Two weight stacks and adjustable pulley columns",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U083",
+    "slug": "incline-leg-press-machine-inclined-rails-footplate-and-padded-carriage",
+    "name": "Incline Leg Press Machine (Inclined rails, footplate and padded carriage)",
+    "primaryImage": "/images/gym-equipment/incline-leg-press-machine-inclined-rails-footplate-and-padded-carriage.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Inclined sled with external plates and foot platform",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U083: Inclined rails, footplate and padded carriage",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U084",
+    "slug": "assisted-dip-and-pull-up-machine-tall-frame-with-overhead-grips-and-assisted-support",
+    "name": "Assisted Dip and Pull-Up Machine (Tall frame with overhead grips and assisted support)",
+    "primaryImage": "/images/gym-equipment/assisted-dip-and-pull-up-machine-tall-frame-with-overhead-grips-and-assisted-support.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Overhead pull-up handles, dip grips and assistance pad",
+    "equipmentType": "bodyweight-stations",
+    "muscleGroups": [
+      "back",
+      "triceps"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U084: Tall frame with overhead grips and assisted support",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U085",
+    "slug": "pull-up-and-dip-station",
+    "name": "Pull-Up and Dip Station",
+    "primaryImage": "/images/gym-equipment/pull-up-and-dip-station.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Fixed dip bars and overhead pull-up grips",
+    "equipmentType": "bodyweight-stations",
+    "muscleGroups": [
+      "back",
+      "triceps"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U085: Freestanding frame with overhead and elbow supports",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U086",
+    "slug": "seated-chest-press-machine-seat-and-forward-lever-handles-on-compact-frame",
+    "name": "Seated Chest Press Machine (Seat and forward lever handles on compact frame)",
+    "primaryImage": "/images/gym-equipment/seated-chest-press-machine-seat-and-forward-lever-handles-on-compact-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Seat and paired press levers, with loading points obscured",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U086: Seat and forward lever handles on compact frame",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U087",
+    "slug": "smith-and-cable-machine-guided-bar-inside-dual-cable-frame",
+    "name": "Smith and Cable Machine (Guided bar inside dual cable frame)",
+    "primaryImage": "/images/gym-equipment/smith-and-cable-machine-guided-bar-inside-dual-cable-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Guided bar and adjustable cables in a shared frame",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U087: Guided bar inside dual cable frame",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U089",
+    "slug": "leg-extension-machine-seated-weight-stack-unit-with-large-shin-rollers",
+    "name": "Leg Extension Machine (Seated weight-stack unit with large shin rollers)",
+    "primaryImage": "/images/gym-equipment/leg-extension-machine-seated-weight-stack-unit-with-large-shin-rollers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Shin roller and seat in front of stack tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U089: Seated weight-stack unit with large shin rollers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U090",
+    "slug": "adjustable-weight-bench-yellow-frame-with-adjustable-backrest",
+    "name": "Adjustable Weight Bench (Yellow frame with adjustable backrest)",
+    "primaryImage": "/images/gym-equipment/adjustable-weight-bench-yellow-frame-with-adjustable-backrest.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/adjustable-weight-bench-yellow-frame-with-adjustable-backrest-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Split adjustable pad on yellow notched frame",
+    "equipmentType": "benches",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U090: Yellow frame with adjustable backrest",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U091",
+    "slug": "incline-leg-press-machine-blue-inclined-rails-with-large-footplate",
+    "name": "Incline Leg Press Machine (Blue inclined rails with large footplate)",
+    "primaryImage": "/images/gym-equipment/incline-leg-press-machine-blue-inclined-rails-with-large-footplate.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Blue sled frame with inclined rails and external load sleeve",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U091: Blue inclined rails with large footplate",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U092",
+    "slug": "incline-leg-press-machine-red-inclined-frame-with-footplate-and-padded-seat",
+    "name": "Incline Leg Press Machine (Red inclined frame with footplate and padded seat)",
+    "primaryImage": "/images/gym-equipment/incline-leg-press-machine-red-inclined-frame-with-footplate-and-padded-seat.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Red padded inclined carriage and external loading posts",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U092: Red inclined frame with footplate and padded seat",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U093",
+    "slug": "weight-plate-round-plate-with-three-hand-grip-openings",
+    "name": "Weight Plate (Round plate with three hand-grip openings)",
+    "primaryImage": "/images/gym-equipment/weight-plate-round-plate-with-three-hand-grip-openings.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Single grip-hole weight plate",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U093: Round plate with three hand-grip openings",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U094",
+    "slug": "seated-chest-press-machine-back-supported-seat-between-two-lever-handles",
+    "name": "Seated Chest Press Machine (Back-supported seat between two lever handles)",
+    "primaryImage": "/images/gym-equipment/seated-chest-press-machine-back-supported-seat-between-two-lever-handles.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Paired front press levers with side loading sleeve",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U094: Back-supported seat between two lever handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U095",
+    "slug": "squat-rack",
+    "name": "Squat Rack",
+    "primaryImage": "/images/gym-equipment/squat-rack.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Free-standing rack with stepped bar catches",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U095: Open rack with stepped bar supports and storage pegs",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U097",
+    "slug": "seated-chest-press-machine-yellow-paired-press-arms-around-upright-padded-seat",
+    "name": "Seated Chest Press Machine (Yellow paired press arms around upright padded seat)",
+    "primaryImage": "/images/gym-equipment/seated-chest-press-machine-yellow-paired-press-arms-around-upright-padded-seat.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Yellow lever arms and press seat; loading not clear",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U097: Yellow paired press arms around upright padded seat",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U098",
+    "slug": "treadmill",
+    "name": "Treadmill",
+    "primaryImage": "/images/gym-equipment/treadmill.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Running deck and electronic display",
+    "equipmentType": "cardio-equipment",
+    "muscleGroups": [
+      "cardio"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U098: Motorized running belt with console",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U099",
+    "slug": "abdominal-coaster-machine",
+    "name": "Abdominal Coaster Machine",
+    "primaryImage": "/images/gym-equipment/abdominal-coaster-machine.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Kneeling carriage on curved rail and upper hand supports",
+    "equipmentType": "bodyweight-stations",
+    "muscleGroups": [
+      "core"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U099: Knee pad on curved rails leading to forward elbow pad and handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U102",
+    "slug": "manual-treadmill",
+    "name": "Manual Treadmill",
+    "primaryImage": "/images/gym-equipment/manual-treadmill.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Manual red moving belt and simple rail",
+    "equipmentType": "cardio-equipment",
+    "muscleGroups": [
+      "cardio"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U102: Inclined belt with fixed front handrail",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U103",
+    "slug": "multi-station-gym-several-cable-stacks-seats-and-overhead-bars",
+    "name": "Multi-Station Gym (Several cable stacks, seats and overhead bars)",
+    "primaryImage": "/images/gym-equipment/multi-station-gym-several-cable-stacks-seats-and-overhead-bars.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/multi-station-gym-several-cable-stacks-seats-and-overhead-bars-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Several exercise positions on interconnected stack frames",
+    "equipmentType": "multi-station-gyms",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U103: Several cable stacks, seats and overhead bars",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U104",
+    "slug": "lat-pulldown-machine-white-cable-tower-overhead-bar-and-seat",
+    "name": "Lat Pulldown Machine (White cable tower, overhead bar and seat)",
+    "primaryImage": "/images/gym-equipment/lat-pulldown-machine-white-cable-tower-overhead-bar-and-seat.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Overhead pulldown, thigh roller and stack frame",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U104: White cable tower, overhead bar and seat",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U105",
+    "slug": "prone-leg-curl-machine-horizontal-padded-bench-with-leg-rollers-and-stack",
+    "name": "Prone Leg Curl Machine (Horizontal padded bench with leg rollers and stack)",
+    "primaryImage": "/images/gym-equipment/prone-leg-curl-machine-horizontal-padded-bench-with-leg-rollers-and-stack.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Prone bench with lower roller and separate stack",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U105: Horizontal padded bench with leg rollers and stack",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U129",
+    "slug": "seated-chest-press-machine-reclined-seat-and-forward-lever-handles",
+    "name": "Seated Chest Press Machine (Reclined seat and forward lever handles)",
+    "primaryImage": "/images/gym-equipment/seated-chest-press-machine-reclined-seat-and-forward-lever-handles.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Reclined press seat and lever handles beside selector tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U129: Reclined seat and forward lever handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U148",
+    "slug": "chest-supported-row-machine-angled-chest-pad-footplate-and-pulling-lever",
+    "name": "Chest-Supported Row Machine (Angled chest pad, footplate and pulling lever)",
+    "primaryImage": "/images/gym-equipment/chest-supported-row-machine-angled-chest-pad-footplate-and-pulling-lever.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Chest-support pad, footplate and direct loading sleeve on row lever",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U148: Angled chest pad, footplate and pulling lever",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U149",
+    "slug": "seated-shoulder-press-machine-upright-seat-below-overhead-lever-handles",
+    "name": "Seated Shoulder Press Machine (Upright seat below overhead lever handles)",
+    "primaryImage": "/images/gym-equipment/seated-shoulder-press-machine-upright-seat-below-overhead-lever-handles.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Round plates mounted on raised shoulder press levers",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "shoulders"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U149: Upright seat below overhead lever handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U150",
+    "slug": "adjustable-weight-bench-red-frame-with-adjustable-black-backrest",
+    "name": "Adjustable Weight Bench (Red frame with adjustable black backrest)",
+    "primaryImage": "/images/gym-equipment/adjustable-weight-bench-red-frame-with-adjustable-black-backrest.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Adjustable split bench on red notched frame",
+    "equipmentType": "benches",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U150: Red frame with adjustable black backrest",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U151",
+    "slug": "seated-and-standing-waist-twister",
+    "name": "Seated and Standing Waist Twister",
+    "primaryImage": "/images/gym-equipment/seated-and-standing-waist-twister.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Seated and standing twist discs with fixed support",
+    "equipmentType": "bodyweight-stations",
+    "muscleGroups": [
+      "core"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U151: Round seat and standing disc beside handhold",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U152",
+    "slug": "seated-chest-press-machine-upright-seat-and-paired-forward-press-levers",
+    "name": "Seated Chest Press Machine (Upright seat and paired forward press levers)",
+    "primaryImage": "/images/gym-equipment/seated-chest-press-machine-upright-seat-and-paired-forward-press-levers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Paired chest press levers and upright pad; loading points unclear",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U152: Upright seat and paired forward press levers",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U172",
+    "slug": "multi-station-gym-several-weight-stacks-seats-and-cable-attachments",
+    "name": "Multi-Station Gym (Several weight stacks, seats and cable attachments)",
+    "primaryImage": "/images/gym-equipment/multi-station-gym-several-weight-stacks-seats-and-cable-attachments.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": "corecap 2.pdf",
+    "sourcePage": 24,
+    "visualIdentification": "Joint cable towers with several distinct seats and stations",
+    "equipmentType": "multi-station-gyms",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U172: Several weight stacks, seats and cable attachments",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U178",
+    "slug": "smith-and-cable-machine-guided-bar-pulley-handles-and-weight-bench",
+    "name": "Smith and Cable Machine (Guided bar, pulley handles and weight bench)",
+    "primaryImage": "/images/gym-equipment/smith-and-cable-machine-guided-bar-pulley-handles-and-weight-bench.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Guided bar and cable grips in frame with bench",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U178: Guided bar, pulley handles and weight bench",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U211",
+    "slug": "leg-extension-machine-seated-lever-unit-with-lower-leg-rollers",
+    "name": "Leg Extension Machine (Seated lever unit with lower-leg rollers)",
+    "primaryImage": "/images/gym-equipment/leg-extension-machine-seated-lever-unit-with-lower-leg-rollers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Front rollers and red levers overlap other equipment. The exact exercise and resistance mechanism need confirmation.",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U211: Seated lever unit with lower-leg rollers",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U212",
+    "slug": "flat-chest-press-machine-flat-bench-and-paired-red-press-arms",
+    "name": "Flat Chest Press Machine (Flat bench and paired red press arms)",
+    "primaryImage": "/images/gym-equipment/flat-chest-press-machine-flat-bench-and-paired-red-press-arms.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Flat press bench and external plate sleeves on red press arms",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U212: Flat bench and paired red press arms",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U213",
+    "slug": "seated-shoulder-press-machine-upright-seat-below-paired-high-lever-handles",
+    "name": "Seated Shoulder Press Machine (Upright seat below paired high lever handles)",
+    "primaryImage": "/images/gym-equipment/seated-shoulder-press-machine-upright-seat-below-paired-high-lever-handles.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "High press arms with projecting sleeves either side of upright pad",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "shoulders"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U213: Upright seat below paired high lever handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U214",
+    "slug": "adjustable-bench-press-station-adjustable-bench-between-tall-bar-supports",
+    "name": "Adjustable Bench Press Station (Adjustable bench between tall bar supports)",
+    "primaryImage": "/images/gym-equipment/adjustable-bench-press-station-adjustable-bench-between-tall-bar-supports.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Incline-adjustable bench between bar supports",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U214: Adjustable bench between tall bar supports",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U215",
+    "slug": "incline-chest-press-machine-inclined-backrest-beneath-angled-lever-arms",
+    "name": "Incline Chest Press Machine (Inclined backrest beneath angled lever arms)",
+    "primaryImage": "/images/gym-equipment/incline-chest-press-machine-inclined-backrest-beneath-angled-lever-arms.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Incline seat and externally loaded orange press arms",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U215: Inclined backrest beneath angled lever arms",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U216",
+    "slug": "incline-chest-press-machine-inclined-seat-and-red-plate-loaded-levers",
+    "name": "Incline Chest Press Machine (Inclined seat and red plate-loaded levers)",
+    "primaryImage": "/images/gym-equipment/incline-chest-press-machine-inclined-seat-and-red-plate-loaded-levers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Round plates visibly mounted on red incline press arms",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U216: Inclined seat and red plate-loaded levers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U217",
+    "slug": "seated-shoulder-press-machine-upright-seat-below-angled-lever-arms",
+    "name": "Seated Shoulder Press Machine (Upright seat below angled lever arms)",
+    "primaryImage": "/images/gym-equipment/seated-shoulder-press-machine-upright-seat-below-angled-lever-arms.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Overhead press handles and projecting loading sleeve",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "shoulders"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U217: Upright seat below angled lever arms",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U244",
+    "slug": "incline-leg-press-machine-inclined-rails-with-seat-footplate-and-plates",
+    "name": "Incline Leg Press Machine (Inclined rails with seat, footplate and plates)",
+    "primaryImage": "/images/gym-equipment/incline-leg-press-machine-inclined-rails-with-seat-footplate-and-plates.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/incline-leg-press-machine-inclined-rails-with-seat-footplate-and-plates-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Inclined sled with plates mounted on axle",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U244: Inclined rails with seat, footplate and plates",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U245",
+    "slug": "chest-supported-row-machine-padded-support-above-paired-pulling-levers",
+    "name": "Chest-Supported Row Machine (Padded support above paired pulling levers)",
+    "primaryImage": "/images/gym-equipment/chest-supported-row-machine-padded-support-above-paired-pulling-levers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Chest-support pad and paired levers with loading plates",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U245: Padded support above paired pulling levers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U246",
+    "slug": "adjustable-weight-bench-pair",
+    "name": "Adjustable Weight Bench Pair",
+    "primaryImage": "/images/gym-equipment/adjustable-weight-bench-pair.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Two split adjustable benches with roller supports",
+    "equipmentType": "benches",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U246: Two padded adjustable benches side by side",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U247",
+    "slug": "weight-plate-round-plate-with-three-grip-openings",
+    "name": "Weight Plate (Round plate with three grip openings)",
+    "primaryImage": "/images/gym-equipment/weight-plate-round-plate-with-three-grip-openings.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Loose triangular-centre plate with hand grips",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U247: Round plate with three grip openings",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U248",
+    "slug": "cable-crossover-machine-twin-adjustable-cable-towers-joined-overhead",
+    "name": "Cable Crossover Machine (Twin adjustable cable towers joined overhead)",
+    "primaryImage": "/images/gym-equipment/cable-crossover-machine-twin-adjustable-cable-towers-joined-overhead.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Adjustable pulley columns on twin cable towers",
+    "equipmentType": "functional-trainers",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U248: Twin adjustable cable towers joined overhead",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U249",
+    "slug": "dumbbell-set-many-round-fixed-dumbbells-on-floor",
+    "name": "Dumbbell Set (Many round fixed dumbbells on floor)",
+    "primaryImage": "/images/gym-equipment/dumbbell-set-many-round-fixed-dumbbells-on-floor.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Loose set of round fixed dumbbells",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U249: Many round fixed dumbbells on floor",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U250",
+    "slug": "adjustable-weight-bench-red-and-black-adjustable-bench",
+    "name": "Adjustable Weight Bench (Red and black adjustable bench)",
+    "primaryImage": "/images/gym-equipment/adjustable-weight-bench-red-and-black-adjustable-bench.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Split red and black adjustable bench",
+    "equipmentType": "benches",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U250: Red and black adjustable bench",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U252",
+    "slug": "barbell-bar-set-three-unloaded-straight-lifting-bars",
+    "name": "Barbell Bar Set (Three unloaded straight lifting bars)",
+    "primaryImage": "/images/gym-equipment/barbell-bar-set-three-unloaded-straight-lifting-bars.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Three loose straight bars with weight sleeves",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U252: Three unloaded straight lifting bars",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U256",
+    "slug": "upright-weight-bench-compact-padded-seat-with-upright-backrest",
+    "name": "Upright Weight Bench (Compact padded seat with upright backrest)",
+    "primaryImage": "/images/gym-equipment/upright-weight-bench-compact-padded-seat-with-upright-backrest.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Freestanding upright bench with short seat",
+    "equipmentType": "benches",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U256: Compact padded seat with upright backrest",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U257",
+    "slug": "seated-preacher-curl-machine",
+    "name": "Seated Preacher Curl Machine",
+    "primaryImage": "/images/gym-equipment/seated-preacher-curl-machine.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Angled arm pad and seated curl lever; resistance origin unclear",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U257: Seat and angled arm support with lever",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U258",
+    "slug": "hip-adductor-or-abductor-machine-green-seat",
+    "name": "Hip Adductor or Abductor Machine (Green Seat)",
+    "primaryImage": "/images/gym-equipment/hip-adductor-or-abductor-machine-green-seat.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Thigh pads and shrouded stack frame; inward versus outward loading unclear",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U258: Seated machine with paired thigh pads",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U259",
+    "slug": "seated-calf-raise-machine-low-seat-and-knee-pads-over-foot-lever",
+    "name": "Seated Calf Raise Machine (Low seat and knee pads over foot lever)",
+    "primaryImage": "/images/gym-equipment/seated-calf-raise-machine-low-seat-and-knee-pads-over-foot-lever.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Knee pad, low foot support and angled loading horn",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "calves"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U259: Low seat and knee pads over foot lever",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U260",
+    "slug": "leg-extension-and-curl-machine-seat-with-adjustable-lever-and-leg-rollers",
+    "name": "Leg Extension and Curl Machine (Seat with adjustable lever and leg rollers)",
+    "primaryImage": "/images/gym-equipment/leg-extension-and-curl-machine-seat-with-adjustable-lever-and-leg-rollers.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/leg-extension-and-curl-machine-seat-with-adjustable-lever-and-leg-rollers-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Adjustable knee-height lever and rollers on selector stack",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U260: Seat with adjustable lever and leg rollers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U261",
+    "slug": "incline-leg-press-machine-sloped-rails-loaded-plates-and-reclined-seat",
+    "name": "Incline Leg Press Machine (Sloped rails, loaded plates and reclined seat)",
+    "primaryImage": "/images/gym-equipment/incline-leg-press-machine-sloped-rails-loaded-plates-and-reclined-seat.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Inclined leg sled with externally mounted circular plates",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U261: Sloped rails, loaded plates and reclined seat",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U262",
+    "slug": "indoor-strength-machine-range",
+    "name": "Indoor Strength Machine Range",
+    "primaryImage": "/images/gym-equipment/indoor-strength-machine-range.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Room showing separate strength equipment",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U262: Several seated weight-stack machines in workshop",
+    "discrepancy": "Range photo shows separate machines rather than a single equipment type",
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U263",
+    "slug": "elliptical-trainer",
+    "name": "Elliptical Trainer",
+    "primaryImage": "/images/gym-equipment/elliptical-trainer.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Elliptical linked pedals, handles and flywheel",
+    "equipmentType": "cardio-equipment",
+    "muscleGroups": [
+      "cardio"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U263: Indoor cardio machine with pedals and moving handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U265",
+    "slug": "lat-pulldown-machine-cable-tower-overhead-bar-and-long-padded-seat",
+    "name": "Lat Pulldown Machine (Cable tower, overhead bar and long padded seat)",
+    "primaryImage": "/images/gym-equipment/lat-pulldown-machine-cable-tower-overhead-bar-and-long-padded-seat.jpg",
+    "additionalReviewedImages": [
+      "/images/gym-equipment/lat-pulldown-machine-cable-tower-overhead-bar-and-long-padded-seat-view-2.jpg"
+    ],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Dedicated overhead pulley and seat on weight tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U265: Cable tower, overhead bar and long padded seat",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U298",
+    "slug": "spin-bike-pair",
+    "name": "Spin Bike Pair",
+    "primaryImage": "/images/gym-equipment/spin-bike-pair.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Two stationary bikes with saddles and enclosed drive",
+    "equipmentType": "cardio-equipment",
+    "muscleGroups": [
+      "cardio"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U298: Two stationary bikes side by side",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U300",
+    "slug": "upright-weight-bench-padded-upright-seat-on-freestanding-frame",
+    "name": "Upright Weight Bench (Padded upright seat on freestanding frame)",
+    "primaryImage": "/images/gym-equipment/upright-weight-bench-padded-upright-seat-on-freestanding-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Separate upright seat and back pad on curved bench frame",
+    "equipmentType": "benches",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U300: Padded upright seat on freestanding frame",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U301",
+    "slug": "hack-squat-machine",
+    "name": "Hack Squat Machine",
+    "primaryImage": "/images/gym-equipment/hack-squat-machine.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Inclined shoulder-pad sled and lower foot platform with external loading",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs",
+      "glutes"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U301: Inclined sliding shoulder pads above foot platform",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U302",
+    "slug": "seated-shoulder-press-machine-upright-seat-below-high-press-levers",
+    "name": "Seated Shoulder Press Machine (Upright seat below high press levers)",
+    "primaryImage": "/images/gym-equipment/seated-shoulder-press-machine-upright-seat-below-high-press-levers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "High lever arms with sleeves either side of upright seat",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "shoulders"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U302: Upright seat below high press levers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U304",
+    "slug": "seated-shoulder-press-machine-upright-seat-with-overhead-press-levers",
+    "name": "Seated Shoulder Press Machine (Upright seat with overhead press levers)",
+    "primaryImage": "/images/gym-equipment/seated-shoulder-press-machine-upright-seat-with-overhead-press-levers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Overhead blue press levers with side plate sleeves",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "shoulders"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U304: Upright seat with overhead press levers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U305",
+    "slug": "incline-leg-press-machine-reclined-seat-facing-inclined-footplate",
+    "name": "Incline Leg Press Machine (Reclined seat facing inclined footplate)",
+    "primaryImage": "/images/gym-equipment/incline-leg-press-machine-reclined-seat-facing-inclined-footplate.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Inclined sled and large footplate facing a low reclined seat",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U305: Reclined seat facing inclined footplate",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U308",
+    "slug": "flat-bench-press-station-bench-beneath-racked-barbell",
+    "name": "Flat Bench Press Station (Bench beneath racked barbell)",
+    "primaryImage": "/images/gym-equipment/flat-bench-press-station-bench-beneath-racked-barbell.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Flat bench below racked free bar",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U308: Bench beneath racked barbell",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U309",
+    "slug": "pec-deck-machine-black-frame",
+    "name": "Pec Deck Machine (Black Frame)",
+    "primaryImage": "/images/gym-equipment/pec-deck-machine-black-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Paired pec fly arms, upright pads and weight tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U309: Upright seat between paired pivoting arms",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U312",
+    "slug": "pec-deck-machine-compact-seat-between-upright-pivoting-arms",
+    "name": "Pec Deck Machine (Compact seat between upright pivoting arms)",
+    "primaryImage": "/images/gym-equipment/pec-deck-machine-compact-seat-between-upright-pivoting-arms.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Pivoting paired fly arms on compact selector tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U312: Compact seat between upright pivoting arms",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U313",
+    "slug": "leg-extension-and-curl-machine-seated-machine-with-adjustable-roller-lever",
+    "name": "Leg Extension and Curl Machine (Seated machine with adjustable roller lever)",
+    "primaryImage": "/images/gym-equipment/leg-extension-and-curl-machine-seated-machine-with-adjustable-roller-lever.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Adjustable roller lever attached to selectorized tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U313: Seated machine with adjustable roller lever",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U314",
+    "slug": "pec-deck-machine-upright-seat-below-paired-pivoting-arms",
+    "name": "Pec Deck Machine (Upright seat below paired pivoting arms)",
+    "primaryImage": "/images/gym-equipment/pec-deck-machine-upright-seat-below-paired-pivoting-arms.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Paired pivoting arms above upright seat with weight tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U314: Upright seat below paired pivoting arms",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U317",
+    "slug": "seated-row-machine-long-seat-and-cable-linked-pulling-handles",
+    "name": "Seated Row Machine (Long seat and cable-linked pulling handles)",
+    "primaryImage": "/images/gym-equipment/seated-row-machine-long-seat-and-cable-linked-pulling-handles.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Low seat and chest-level pulling handles on a dedicated stack frame",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U317: Long seat and cable-linked pulling handles",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U319",
+    "slug": "multi-station-gym-black-cable-towers-seats-and-several-attachments",
+    "name": "Multi-Station Gym (Black cable towers, seats and several attachments)",
+    "primaryImage": "/images/gym-equipment/multi-station-gym-black-cable-towers-seats-and-several-attachments.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Multiple handles and seats on one cable gym",
+    "equipmentType": "multi-station-gyms",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U319: Black cable towers, seats and several attachments",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U320",
+    "slug": "flat-bench-press-station-flat-bench-between-barbell-uprights",
+    "name": "Flat Bench Press Station (Flat bench between barbell uprights)",
+    "primaryImage": "/images/gym-equipment/flat-bench-press-station-flat-bench-between-barbell-uprights.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Flat pad below dedicated barbell supports",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "chest"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U320: Flat bench between barbell uprights",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U321",
+    "slug": "lat-pulldown-machine-high-cable-bar-above-seat-and-thigh-rollers",
+    "name": "Lat Pulldown Machine (High cable bar above seat and thigh rollers)",
+    "primaryImage": "/images/gym-equipment/lat-pulldown-machine-high-cable-bar-above-seat-and-thigh-rollers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "High pulldown arm, thigh pads and stack tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U321: High cable bar above seat and thigh rollers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U322",
+    "slug": "prone-leg-curl-machine-long-padded-bench-with-ankle-roller-lever",
+    "name": "Prone Leg Curl Machine (Long padded bench with ankle roller lever)",
+    "primaryImage": "/images/gym-equipment/prone-leg-curl-machine-long-padded-bench-with-ankle-roller-lever.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Horizontal bench with roller and a stack tower",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U322: Long padded bench with ankle roller lever",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U325",
+    "slug": "multi-function-home-gym",
+    "name": "Multi-Function Home Gym",
+    "primaryImage": "/images/gym-equipment/multi-function-home-gym.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "One compact seat with several padded levers; loading and supported uses unclear",
+    "equipmentType": null,
+    "muscleGroups": [],
+    "confidence": "low",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U325: Upright seat, press arms and leg rollers",
+    "discrepancy": null,
+    "reviewStatus": "pending-review"
+  },
+  {
+    "id": "U334",
+    "slug": "cable-crossover-machine-blue-twin-weight-stack-columns-with-pulleys",
+    "name": "Cable Crossover Machine (Blue twin weight-stack columns with pulleys)",
+    "primaryImage": "/images/gym-equipment/cable-crossover-machine-blue-twin-weight-stack-columns-with-pulleys.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Twin adjustable cable columns joined overhead",
+    "equipmentType": "functional-trainers",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U334: Blue twin weight-stack columns with pulleys",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U335",
+    "slug": "cable-crossover-machine-twin-cable-towers-joined-overhead",
+    "name": "Cable Crossover Machine (Twin cable towers joined overhead)",
+    "primaryImage": "/images/gym-equipment/cable-crossover-machine-twin-cable-towers-joined-overhead.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Tall adjustable cable columns and joined overhead frame",
+    "equipmentType": "functional-trainers",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U335: Twin cable towers joined overhead",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U345",
+    "slug": "seated-chest-press-machine-weight-stack-beside-seated-press-handles",
+    "name": "Seated Chest Press Machine (Weight stack beside seated press handles)",
+    "primaryImage": "/images/gym-equipment/seated-chest-press-machine-weight-stack-beside-seated-press-handles.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": "corecap 2.pdf",
+    "sourcePage": 6,
+    "visualIdentification": "Selectorized seated dip with downward grips at the sides of upright pad",
+    "equipmentType": "selectorized-machines",
+    "muscleGroups": [
+      "triceps"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U345: Weight stack beside seated press handles",
+    "discrepancy": "Published chest press label conflicts with the clearly matching Seated Tricep Dip photo in corecap 2.pdf page 6",
+    "reviewStatus": "classified",
+    "correction": {
+      "name": "Seated Tricep Dip Machine",
+      "description": "A padded seated station with side dip levers and an integrated weight stack."
+    }
+  },
+  {
+    "id": "U346",
+    "slug": "back-extension-bench-angled-hip-pads-ankle-supports-and-footplate",
+    "name": "Back Extension Bench (Angled hip pads, ankle supports and footplate)",
+    "primaryImage": "/images/gym-equipment/back-extension-bench-angled-hip-pads-ankle-supports-and-footplate.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Angled hip pads and fixed lower leg supports",
+    "equipmentType": "benches",
+    "muscleGroups": [
+      "core"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U346: Angled hip pads, ankle supports and footplate",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U347",
+    "slug": "smith-machine-guided-bar-inside-tall-frame",
+    "name": "Smith Machine (Guided bar inside tall frame)",
+    "primaryImage": "/images/gym-equipment/smith-machine-guided-bar-inside-tall-frame.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Guided lifting bar between tall rails and stops",
+    "equipmentType": "smith-machines-racks",
+    "muscleGroups": [
+      "full-body"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U347: Guided bar inside tall frame",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U348",
+    "slug": "chest-supported-row-machine-angled-torso-pad-above-paired-pulling-levers",
+    "name": "Chest-Supported Row Machine (Angled torso pad above paired pulling levers)",
+    "primaryImage": "/images/gym-equipment/chest-supported-row-machine-angled-torso-pad-above-paired-pulling-levers.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Paired row levers loaded with red plates and torso support",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "back"
+    ],
+    "confidence": "medium",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U348: Angled torso pad above paired pulling levers",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U349",
+    "slug": "incline-leg-press-machine-sloped-rails-with-seat-and-large-footplate",
+    "name": "Incline Leg Press Machine (Sloped rails with seat and large footplate)",
+    "primaryImage": "/images/gym-equipment/incline-leg-press-machine-sloped-rails-with-seat-and-large-footplate.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Inclined leg sled with visible loaded plates",
+    "equipmentType": "plate-loaded-machines",
+    "muscleGroups": [
+      "legs"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U349: Sloped rails with seat and large footplate",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U350",
+    "slug": "assisted-dip-and-pull-up-machine-overhead-grips-and-assisted-knee-platform",
+    "name": "Assisted Dip and Pull-Up Machine (Overhead grips and assisted knee platform)",
+    "primaryImage": "/images/gym-equipment/assisted-dip-and-pull-up-machine-overhead-grips-and-assisted-knee-platform.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": "corecap 2.pdf",
+    "sourcePage": 2,
+    "visualIdentification": "Overhead grips, dip handles and assistance platform; matches corecap 2 page 2",
+    "equipmentType": "bodyweight-stations",
+    "muscleGroups": [
+      "back",
+      "triceps"
+    ],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U350: Overhead grips and assisted knee platform",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U352",
+    "slug": "dumbbell",
+    "name": "Dumbbell",
+    "primaryImage": "/images/gym-equipment/dumbbell.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": "CORECAP FITNESS.pdf",
+    "sourcePage": 33,
+    "visualIdentification": "Single round fixed dumbbell; pictured in CORECAP FITNESS page 33",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U352: Single round fixed dumbbell",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  },
+  {
+    "id": "U355",
+    "slug": "barbell-bar-set-several-straight-and-shaped-weightlifting-bars",
+    "name": "Barbell Bar Set (Several straight and shaped weightlifting bars)",
+    "primaryImage": "/images/gym-equipment/barbell-bar-set-several-straight-and-shaped-weightlifting-bars.jpg",
+    "additionalReviewedImages": [],
+    "sourcePdf": null,
+    "sourcePage": null,
+    "visualIdentification": "Assorted loose straight, curved and enclosed-grip bars",
+    "equipmentType": "free-weights",
+    "muscleGroups": [],
+    "confidence": "high",
+    "evidence": "Published gallery and PRODUCT_AUDIT.md U355: Several straight and shaped weightlifting bars",
+    "discrepancy": null,
+    "reviewStatus": "classified"
+  }
+]

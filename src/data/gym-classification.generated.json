@@ -1,0 +1,1282 @@
+{
+  "U001": {
+    "slug": "dumbbell-pair-black-hexagonal-flat-pair",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U002": {
+    "slug": "weight-plate-set",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U004": {
+    "slug": "seated-row-machine-low-seat-and-cable-row-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U005": {
+    "slug": "seated-leg-press-machine",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U006": {
+    "slug": "cable-crossover-machine-twin-adjustable-cable-towers-and-overhead-bar",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "functional-trainers",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U007": {
+    "slug": "adjustable-weight-bench-padded-two-part-bench-with-adjustment-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": []
+    }
+  },
+  "U008": {
+    "slug": "weight-plate-pair",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U009": {
+    "slug": "smith-and-cable-machine-guided-bar-inside-cable-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U011": {
+    "slug": "lat-pulldown-machine-seat-and-overhead-pull-handles-on-weight-stack-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U012": {
+    "slug": "dumbbell-rack-with-dumbbells",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "storage-racks",
+      "muscleGroups": []
+    }
+  },
+  "U282": {
+    "slug": "smith-and-cable-machine-guided-bar-pulley-towers-and-attachments",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U036": {
+    "slug": "smith-and-cable-machine-red-and-black-guided-bar-cable-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U015": {
+    "slug": "leg-extension-machine-seated-machine-with-lower-leg-rollers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U050": {
+    "slug": "flat-chest-press-machine-flat-bench-below-red-lever-arms",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U017": {
+    "slug": "multi-station-gym-bench-guided-bar-and-overhead-cable-attachments",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "multi-station-gyms",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U018": {
+    "slug": "multi-station-gym-red-frame-with-several-seats-and-weight-stacks",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "multi-station-gyms",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U019": {
+    "slug": "dumbbell-pair-black-hexagonal-upright-pair",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U020": {
+    "slug": "spin-bike-stationary-bike-with-saddle-handlebars-and-enclosed-drive",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "cardio-equipment",
+      "muscleGroups": [
+        "cardio"
+      ]
+    }
+  },
+  "U021": {
+    "slug": "spin-bike-stationary-bike-with-flywheel-and-adjustable-saddle",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "cardio-equipment",
+      "muscleGroups": [
+        "cardio"
+      ]
+    }
+  },
+  "U025": {
+    "slug": "multi-station-gym-yellow-frame-with-several-seats-and-cable-stacks",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "multi-station-gyms",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U026": {
+    "slug": "adjustable-cable-pulley-machine",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "functional-trainers",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U027": {
+    "slug": "seated-chest-press-machine-reclined-seat-and-paired-forward-lever-handles",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U028": {
+    "slug": "squat-machine-shoulder-pads-above-angled-standing-platform",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs",
+        "glutes"
+      ]
+    }
+  },
+  "U029": {
+    "slug": "incline-chest-press-machine-angled-bench-beneath-paired-lever-arms",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U030": {
+    "slug": "lat-pulldown-machine-long-overhead-bar-cable-tower-and-seat",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U031": {
+    "slug": "lat-pulldown-machine-overhead-bar-seat-and-thigh-pads",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U032": {
+    "slug": "smith-machine-guided-bar-with-hooks-inside-tall-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U033": {
+    "slug": "weightlifting-platform",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "gym-accessories",
+      "muscleGroups": []
+    }
+  },
+  "U034": {
+    "slug": "adjustable-bench-press-station-adjustable-bench-between-barbell-supports",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U035": {
+    "slug": "dumbbell-set-several-shiny-fixed-dumbbells",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U037": {
+    "slug": "seated-shoulder-press-machine-upright-seat-and-overhead-lever-handles",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "shoulders"
+      ]
+    }
+  },
+  "U038": {
+    "slug": "incline-chest-press-machine-inclined-seat-and-paired-press-arms",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U040": {
+    "slug": "back-extension-bench-inclined-torso-pad-with-lower-leg-supports",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "core"
+      ]
+    }
+  },
+  "U042": {
+    "slug": "stair-climber",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "cardio-equipment",
+      "muscleGroups": [
+        "cardio"
+      ]
+    }
+  },
+  "U043": {
+    "slug": "decline-sit-up-bench-sloping-bench-with-raised-leg-rollers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "core"
+      ]
+    }
+  },
+  "U044": {
+    "slug": "decline-sit-up-bench-angled-padded-bench-with-ankle-rollers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "core"
+      ]
+    }
+  },
+  "U045": {
+    "slug": "preacher-curl-machine",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "biceps"
+      ]
+    }
+  },
+  "U046": {
+    "slug": "seated-shoulder-press-machine-upright-seat-below-two-overhead-lever-arms",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "shoulders"
+      ]
+    }
+  },
+  "U047": {
+    "slug": "smith-machine-red-frame-with-guided-bar-and-storage-pegs",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U049": {
+    "slug": "barbell-storage-rack",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "storage-racks",
+      "muscleGroups": []
+    }
+  },
+  "U051": {
+    "slug": "squat-machine-shoulder-and-back-pads-above-angled-foot-platform",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs",
+        "glutes"
+      ]
+    }
+  },
+  "U052": {
+    "slug": "flat-weight-bench",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": []
+    }
+  },
+  "U053": {
+    "slug": "adjustable-weight-bench-raised-backrest-and-lower-leg-rollers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": []
+    }
+  },
+  "U056": {
+    "slug": "flat-bench-press-station-flat-bench-between-barbell-supports",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U057": {
+    "slug": "incline-bench-press-station-inclined-bench-between-barbell-supports",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U058": {
+    "slug": "flat-bench-press-station-flat-bench-with-racked-barbell-and-plates",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U059": {
+    "slug": "decline-bench-press-station",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U060": {
+    "slug": "incline-bench-press-station-inclined-bench-with-separate-upright-supports",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U061": {
+    "slug": "seated-calf-raise-machine-seat-knee-pad-and-low-foot-lever",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U062": {
+    "slug": "manual-treadmill-with-exercise-attachments",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "cardio-equipment",
+      "muscleGroups": [
+        "cardio"
+      ]
+    }
+  },
+  "U063": {
+    "slug": "smith-machine-green-and-black-frame-with-guided-bar",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U064": {
+    "slug": "pec-deck-machine-yellow-arms",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U067": {
+    "slug": "indoor-gym-installation",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U068": {
+    "slug": "lat-pulldown-machine-overhead-bar-weight-stack-and-padded-seat",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U072": {
+    "slug": "multi-grip-barbell",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U073": {
+    "slug": "preacher-curl-station",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U076": {
+    "slug": "multi-station-gym-white-frame-with-several-seats-and-cable-stacks",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "multi-station-gyms",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U077": {
+    "slug": "hip-adductor-or-abductor-machine-grey-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U081": {
+    "slug": "cable-crossover-machine-two-weight-stacks-and-adjustable-pulley-columns",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "functional-trainers",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U083": {
+    "slug": "incline-leg-press-machine-inclined-rails-footplate-and-padded-carriage",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U084": {
+    "slug": "assisted-dip-and-pull-up-machine-tall-frame-with-overhead-grips-and-assisted-support",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "bodyweight-stations",
+      "muscleGroups": [
+        "back",
+        "triceps"
+      ]
+    }
+  },
+  "U085": {
+    "slug": "pull-up-and-dip-station",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "bodyweight-stations",
+      "muscleGroups": [
+        "back",
+        "triceps"
+      ]
+    }
+  },
+  "U086": {
+    "slug": "seated-chest-press-machine-seat-and-forward-lever-handles-on-compact-frame",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U087": {
+    "slug": "smith-and-cable-machine-guided-bar-inside-dual-cable-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U089": {
+    "slug": "leg-extension-machine-seated-weight-stack-unit-with-large-shin-rollers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U090": {
+    "slug": "adjustable-weight-bench-yellow-frame-with-adjustable-backrest",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": []
+    }
+  },
+  "U091": {
+    "slug": "incline-leg-press-machine-blue-inclined-rails-with-large-footplate",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U092": {
+    "slug": "incline-leg-press-machine-red-inclined-frame-with-footplate-and-padded-seat",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U093": {
+    "slug": "weight-plate-round-plate-with-three-hand-grip-openings",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U094": {
+    "slug": "seated-chest-press-machine-back-supported-seat-between-two-lever-handles",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U095": {
+    "slug": "squat-rack",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U097": {
+    "slug": "seated-chest-press-machine-yellow-paired-press-arms-around-upright-padded-seat",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U098": {
+    "slug": "treadmill",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "cardio-equipment",
+      "muscleGroups": [
+        "cardio"
+      ]
+    }
+  },
+  "U099": {
+    "slug": "abdominal-coaster-machine",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "bodyweight-stations",
+      "muscleGroups": [
+        "core"
+      ]
+    }
+  },
+  "U102": {
+    "slug": "manual-treadmill",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "cardio-equipment",
+      "muscleGroups": [
+        "cardio"
+      ]
+    }
+  },
+  "U103": {
+    "slug": "multi-station-gym-several-cable-stacks-seats-and-overhead-bars",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "multi-station-gyms",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U104": {
+    "slug": "lat-pulldown-machine-white-cable-tower-overhead-bar-and-seat",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U105": {
+    "slug": "prone-leg-curl-machine-horizontal-padded-bench-with-leg-rollers-and-stack",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U129": {
+    "slug": "seated-chest-press-machine-reclined-seat-and-forward-lever-handles",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U148": {
+    "slug": "chest-supported-row-machine-angled-chest-pad-footplate-and-pulling-lever",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U149": {
+    "slug": "seated-shoulder-press-machine-upright-seat-below-overhead-lever-handles",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "shoulders"
+      ]
+    }
+  },
+  "U150": {
+    "slug": "adjustable-weight-bench-red-frame-with-adjustable-black-backrest",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": []
+    }
+  },
+  "U151": {
+    "slug": "seated-and-standing-waist-twister",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "bodyweight-stations",
+      "muscleGroups": [
+        "core"
+      ]
+    }
+  },
+  "U152": {
+    "slug": "seated-chest-press-machine-upright-seat-and-paired-forward-press-levers",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U172": {
+    "slug": "multi-station-gym-several-weight-stacks-seats-and-cable-attachments",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "multi-station-gyms",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U178": {
+    "slug": "smith-and-cable-machine-guided-bar-pulley-handles-and-weight-bench",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U211": {
+    "slug": "leg-extension-machine-seated-lever-unit-with-lower-leg-rollers",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U212": {
+    "slug": "flat-chest-press-machine-flat-bench-and-paired-red-press-arms",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U213": {
+    "slug": "seated-shoulder-press-machine-upright-seat-below-paired-high-lever-handles",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "shoulders"
+      ]
+    }
+  },
+  "U214": {
+    "slug": "adjustable-bench-press-station-adjustable-bench-between-tall-bar-supports",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U215": {
+    "slug": "incline-chest-press-machine-inclined-backrest-beneath-angled-lever-arms",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U216": {
+    "slug": "incline-chest-press-machine-inclined-seat-and-red-plate-loaded-levers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U217": {
+    "slug": "seated-shoulder-press-machine-upright-seat-below-angled-lever-arms",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "shoulders"
+      ]
+    }
+  },
+  "U244": {
+    "slug": "incline-leg-press-machine-inclined-rails-with-seat-footplate-and-plates",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U245": {
+    "slug": "chest-supported-row-machine-padded-support-above-paired-pulling-levers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U246": {
+    "slug": "adjustable-weight-bench-pair",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": []
+    }
+  },
+  "U247": {
+    "slug": "weight-plate-round-plate-with-three-grip-openings",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U248": {
+    "slug": "cable-crossover-machine-twin-adjustable-cable-towers-joined-overhead",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "functional-trainers",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U249": {
+    "slug": "dumbbell-set-many-round-fixed-dumbbells-on-floor",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U250": {
+    "slug": "adjustable-weight-bench-red-and-black-adjustable-bench",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": []
+    }
+  },
+  "U252": {
+    "slug": "barbell-bar-set-three-unloaded-straight-lifting-bars",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U256": {
+    "slug": "upright-weight-bench-compact-padded-seat-with-upright-backrest",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": []
+    }
+  },
+  "U257": {
+    "slug": "seated-preacher-curl-machine",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U258": {
+    "slug": "hip-adductor-or-abductor-machine-green-seat",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U259": {
+    "slug": "seated-calf-raise-machine-low-seat-and-knee-pads-over-foot-lever",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "calves"
+      ]
+    }
+  },
+  "U260": {
+    "slug": "leg-extension-and-curl-machine-seat-with-adjustable-lever-and-leg-rollers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U261": {
+    "slug": "incline-leg-press-machine-sloped-rails-loaded-plates-and-reclined-seat",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U262": {
+    "slug": "indoor-strength-machine-range",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U263": {
+    "slug": "elliptical-trainer",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "cardio-equipment",
+      "muscleGroups": [
+        "cardio"
+      ]
+    }
+  },
+  "U265": {
+    "slug": "lat-pulldown-machine-cable-tower-overhead-bar-and-long-padded-seat",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U298": {
+    "slug": "spin-bike-pair",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "cardio-equipment",
+      "muscleGroups": [
+        "cardio"
+      ]
+    }
+  },
+  "U300": {
+    "slug": "upright-weight-bench-padded-upright-seat-on-freestanding-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": []
+    }
+  },
+  "U301": {
+    "slug": "hack-squat-machine",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs",
+        "glutes"
+      ]
+    }
+  },
+  "U302": {
+    "slug": "seated-shoulder-press-machine-upright-seat-below-high-press-levers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "shoulders"
+      ]
+    }
+  },
+  "U304": {
+    "slug": "seated-shoulder-press-machine-upright-seat-with-overhead-press-levers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "shoulders"
+      ]
+    }
+  },
+  "U305": {
+    "slug": "incline-leg-press-machine-reclined-seat-facing-inclined-footplate",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U308": {
+    "slug": "flat-bench-press-station-bench-beneath-racked-barbell",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U309": {
+    "slug": "pec-deck-machine-black-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U312": {
+    "slug": "pec-deck-machine-compact-seat-between-upright-pivoting-arms",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U313": {
+    "slug": "leg-extension-and-curl-machine-seated-machine-with-adjustable-roller-lever",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U314": {
+    "slug": "pec-deck-machine-upright-seat-below-paired-pivoting-arms",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U317": {
+    "slug": "seated-row-machine-long-seat-and-cable-linked-pulling-handles",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U319": {
+    "slug": "multi-station-gym-black-cable-towers-seats-and-several-attachments",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "multi-station-gyms",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U320": {
+    "slug": "flat-bench-press-station-flat-bench-between-barbell-uprights",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "chest"
+      ]
+    }
+  },
+  "U321": {
+    "slug": "lat-pulldown-machine-high-cable-bar-above-seat-and-thigh-rollers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U322": {
+    "slug": "prone-leg-curl-machine-long-padded-bench-with-ankle-roller-lever",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U325": {
+    "slug": "multi-function-home-gym",
+    "gym": {
+      "status": "pending-review"
+    }
+  },
+  "U334": {
+    "slug": "cable-crossover-machine-blue-twin-weight-stack-columns-with-pulleys",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "functional-trainers",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U335": {
+    "slug": "cable-crossover-machine-twin-cable-towers-joined-overhead",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "functional-trainers",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U345": {
+    "slug": "seated-chest-press-machine-weight-stack-beside-seated-press-handles",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "selectorized-machines",
+      "muscleGroups": [
+        "triceps"
+      ]
+    },
+    "correction": {
+      "name": "Seated Tricep Dip Machine",
+      "description": "A padded seated station with side dip levers and an integrated weight stack."
+    }
+  },
+  "U346": {
+    "slug": "back-extension-bench-angled-hip-pads-ankle-supports-and-footplate",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "benches",
+      "muscleGroups": [
+        "core"
+      ]
+    }
+  },
+  "U347": {
+    "slug": "smith-machine-guided-bar-inside-tall-frame",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "smith-machines-racks",
+      "muscleGroups": [
+        "full-body"
+      ]
+    }
+  },
+  "U348": {
+    "slug": "chest-supported-row-machine-angled-torso-pad-above-paired-pulling-levers",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "back"
+      ]
+    }
+  },
+  "U349": {
+    "slug": "incline-leg-press-machine-sloped-rails-with-seat-and-large-footplate",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "plate-loaded-machines",
+      "muscleGroups": [
+        "legs"
+      ]
+    }
+  },
+  "U350": {
+    "slug": "assisted-dip-and-pull-up-machine-overhead-grips-and-assisted-knee-platform",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "bodyweight-stations",
+      "muscleGroups": [
+        "back",
+        "triceps"
+      ]
+    }
+  },
+  "U352": {
+    "slug": "dumbbell",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  },
+  "U355": {
+    "slug": "barbell-bar-set-several-straight-and-shaped-weightlifting-bars",
+    "gym": {
+      "status": "classified",
+      "equipmentType": "free-weights",
+      "muscleGroups": []
+    }
+  }
+}

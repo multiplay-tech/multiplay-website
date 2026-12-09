@@ -44,7 +44,45 @@ export async function validateCatalog(products, { checkFiles = true } = {}) {
 
 async function main() {
   const audit=await readAudit(), products=await readJSON('src/data/client-identified.json');
-  const errors=await validateCatalog(products);
+  const registry = await readJSON('src/data/gym-registry.json');
+  const gymAudit = await readJSON('GYM_EQUIPMENT_CLASSIFICATION.json');
+  const gymData = await readJSON('src/data/gym-classification.generated.json');
+  const gymProducts = products.filter(product => product.category === 'gym-equipment');
+  const errors = [];
+  const reviewed = new Map(gymAudit.map(row => [row.id, row]));
+  if (gymAudit.length !== reviewed.size || reviewed.size !== gymProducts.length || Object.keys(gymData).length !== gymProducts.length) {
+    errors.push('Gym visual audit must cover every published Gym Equipment product exactly once');
+  }
+  const published = products.map(product => {
+    const entry = gymData[product.sourceId];
+    if (product.category !== 'gym-equipment') {
+      if (entry || product.gym) errors.push(`Gym classification on non-gym product ${product.slug}`);
+      return product;
+    }
+    const row = reviewed.get(product.sourceId);
+    if (!row || !entry || row.slug !== product.slug || entry.slug !== product.slug
+        || row.primaryImage !== product.images[0] || JSON.stringify(row.additionalReviewedImages) !== JSON.stringify(product.images.slice(1))) {
+      errors.push(`Missing or stale gym visual review for ${product.slug}`);
+      return product;
+    }
+    const gym = entry.gym;
+    if (gym?.status === 'classified') {
+      if (!Object.hasOwn(registry.equipment, gym.equipmentType) || !Array.isArray(gym.muscleGroups)
+          || gym.muscleGroups.some(group => !Object.hasOwn(registry.muscles, group))
+          || new Set(gym.muscleGroups).size !== gym.muscleGroups.length || row.reviewStatus !== 'classified'
+          || row.equipmentType !== gym.equipmentType || JSON.stringify(row.muscleGroups) !== JSON.stringify(gym.muscleGroups)) {
+        errors.push(`Invalid stored gym classification for ${product.slug}`);
+      }
+    } else if (gym?.status !== 'pending-review' || row.reviewStatus !== 'pending-review'
+               || Object.keys(gym).length !== 1 || row.equipmentType !== null || row.muscleGroups.length) {
+      errors.push(`Invalid unresolved gym classification for ${product.slug}`);
+    }
+    if (JSON.stringify(entry.correction) !== JSON.stringify(row.correction) || (entry.correction && !row.discrepancy)) {
+      errors.push(`Undocumented gym correction: ${product.slug}`);
+    }
+    return { ...product, ...entry.correction, gym };
+  });
+  errors.push(...await validateCatalog(published));
   const ledger=await readJSON('scripts/catalog-ledger.json');
   const cats=await readJSON('src/data/catalog-categories.json');
   const redirects=await readJSON('src/data/catalog-redirects.json');

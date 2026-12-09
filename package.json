@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint src next.config.mjs eslint.config.mjs",
     "build:catalog": "node scripts/build-catalog-from-audit.mjs",
-    "validate:catalog": "node scripts/validate-catalog.mjs"
+    "validate:catalog": "node scripts/validate-catalog.mjs",
+    "build:gym-classification": "node scripts/build-gym-classification.mjs",
+    "test:gym-filters": "node --test scripts/test-gym-filters.mjs"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.1.1",

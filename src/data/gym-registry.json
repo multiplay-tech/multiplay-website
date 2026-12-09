@@ -1,0 +1,28 @@
+{
+  "equipment": {
+    "cardio-equipment": "Cardio Equipment",
+    "selectorized-machines": "Selectorized Strength Machines",
+    "plate-loaded-machines": "Plate-Loaded Machines",
+    "functional-trainers": "Cable & Functional Trainers",
+    "smith-machines-racks": "Smith Machines & Power Racks",
+    "benches": "Benches",
+    "free-weights": "Free Weights",
+    "storage-racks": "Storage & Weight Racks",
+    "multi-station-gyms": "Multi-Station Gyms",
+    "gym-accessories": "Gym Accessories",
+    "bodyweight-stations": "Bodyweight & Core Stations"
+  },
+  "muscles": {
+    "chest": "Chest",
+    "back": "Back",
+    "shoulders": "Shoulders",
+    "biceps": "Biceps",
+    "triceps": "Triceps",
+    "legs": "Legs",
+    "glutes": "Glutes",
+    "calves": "Calves",
+    "core": "Core",
+    "full-body": "Full Body",
+    "cardio": "Cardio"
+  }
+}
