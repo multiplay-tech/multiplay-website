@@ -4,4 +4,8 @@ next-env.d.ts
 *.tsbuildinfo
 .env*.local
 Product info/
-man*.jpg
+/man*.jpg
+.catalog-import/
+__pycache__/
+/More products/
+/PDF_PRODUCT_MANIFEST.json
