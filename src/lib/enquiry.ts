@@ -27,10 +27,12 @@ export const projectTypes = [
 
 export function buildEnquiryText(f: EnquiryFields, lines: EnquiryLine[]): string {
   const rows: string[] = [`New enquiry for ${site.name}`, ""];
-  rows.push(`Name: ${f.name}`, `Phone: ${f.phone}`);
+  rows.push(`Name: ${f.name}`);
+  if (f.phone) rows.push(`Phone: ${f.phone}`);
   if (f.email) rows.push(`Email: ${f.email}`);
   if (f.organization) rows.push(`Organization: ${f.organization}`);
-  rows.push(`Project type: ${f.projectType}`, `Location: ${f.location}`);
+  if (f.projectType) rows.push(`Project type: ${f.projectType}`);
+  rows.push(`Location: ${f.location}`);
   if (f.categories.length) rows.push(`Interested in: ${f.categories.join(", ")}`);
   if (f.size) rows.push(`Project size / quantity: ${f.size}`);
   if (lines.length) {
@@ -57,9 +59,8 @@ export type Errors = Partial<Record<keyof EnquiryFields, string>>;
 export function validate(f: EnquiryFields): Errors {
   const e: Errors = {};
   if (f.name.trim().length < 2) e.name = "Please enter your name.";
-  if (f.phone.replace(/\D/g, "").length < 7) e.phone = "Please enter a valid phone number.";
+  if (f.phone && f.phone.replace(/\D/g, "").length < 7) e.phone = "Please enter a valid phone number.";
   if (f.email && !/^\S+@\S+\.\S+$/.test(f.email)) e.email = "That email doesn't look right.";
-  if (!f.projectType) e.projectType = "Please choose a project type.";
   if (f.location.trim().length < 2) e.location = "Please tell us the project location.";
   return e;
 }

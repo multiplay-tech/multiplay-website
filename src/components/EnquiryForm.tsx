@@ -144,7 +144,7 @@ export function EnquiryForm({ defaultProjectType = "" }: { defaultProjectType?: 
         {err("name")}
       </div>
       <div>
-        <label htmlFor="f-phone" className="mb-1 block font-semibold">Phone *</label>
+        <label htmlFor="f-phone" className="mb-1 block font-semibold">Phone (optional)</label>
         <input id="f-phone" type="tel" inputMode="tel" className="field" autoComplete="tel" value={f.phone} onChange={(e) => set("phone", e.target.value)} {...aria("phone")} />
         {err("phone")}
       </div>
@@ -158,7 +158,7 @@ export function EnquiryForm({ defaultProjectType = "" }: { defaultProjectType?: 
         <input id="f-organization" className="field" autoComplete="organization" value={f.organization} onChange={(e) => set("organization", e.target.value)} />
       </div>
       <div>
-        <label htmlFor="f-projectType" className="mb-1 block font-semibold">Project type *</label>
+        <label htmlFor="f-projectType" className="mb-1 block font-semibold">Project type (optional)</label>
         <select id="f-projectType" className="field" value={f.projectType} onChange={(e) => set("projectType", e.target.value)} {...aria("projectType")}>
           <option value="">Select…</option>
           {projectTypes.map((t) => (
